@@ -3,77 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BIPRO PharmaOne | Pharmacy Management Software for Nepal</title>
-  <meta name="description" content="BIPRO PharmaOne — complete offline pharmacy management software for Windows. Sales billing, inventory, accounting, controlled drug register, backup, and reports. Designed for retail pharmacies in Nepal.">
+  <title>BIPRO PharmaOne v1.0.16 | Offline Pharmacy Management Software for Nepal</title>
+  <meta name="description" content="BIPRO PharmaOne v1.0.16 — offline Windows pharmacy ERP with PostgreSQL 17.11. Billing, FEFO inventory, double-entry accounting, A4/80mm/58mm challan printing, and optional MediPro .trn migration.">
   <link rel="canonical" href="https://www.bimalpharmacy.com.np/bipro-pharmaone">
-  <meta property="og:title" content="BIPRO PharmaOne | Pharmacy Management Software for Nepal">
-  <meta property="og:description" content="BIPRO PharmaOne — complete offline pharmacy management software. Sales, inventory, accounting, CDR, backup, and reports. 30-day free trial.">
+  <meta property="og:title" content="BIPRO PharmaOne v1.0.16 | Offline Pharmacy Management Software for Nepal">
+  <meta property="og:description" content="Complete offline pharmacy ERP for Windows with PostgreSQL 17.11, FEFO inventory, double-entry accounting, and optional one-click MediPro .trn migration. 30-day free trial.">
   <meta property="og:url" content="https://www.bimalpharmacy.com.np/bipro-pharmaone">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.bimalpharmacy.com.np/photo1.jpg">
   <meta property="og:site_name" content="Bimal Pharmacy">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BIPRO PharmaOne | Pharmacy Management Software for Nepal">
-  <meta name="twitter:description" content="BIPRO PharmaOne — complete offline pharmacy management software. Sales, inventory, accounting, CDR, backup, and reports.">
+  <meta name="twitter:title" content="BIPRO PharmaOne v1.0.16 | Offline Pharmacy Management Software for Nepal">
+  <meta name="twitter:description" content="Offline Windows pharmacy ERP with PostgreSQL 17.11, FEFO inventory, accounting, and optional MediPro .trn migration.">
   <meta name="twitter:image" content="https://www.bimalpharmacy.com.np/photo1.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "BIPRO PharmaOne",
+    "softwareVersion": "1.0.16",
+    "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+    "applicationCategory": "BusinessApplication",
+    "downloadUrl": "https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16/BIPRO_PharmaOne_Bundled_v1.0.16.exe",
+    "fileSize": "445924941",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "NPR",
+      "description": "30-day free trial included; offline RSA-2048 licensing after trial"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Bimal Pharmacy",
+      "email": "admin@bimalpharmacy.com.np",
+      "telephone": "056-593288"
+    }
+  }
+  </script>
   <link rel="stylesheet" href="style.css">
   <script src="components.js" defer></script>
   <style>
-    .pharma-hero { background: linear-gradient(135deg,#064e3b 0%,#065f46 60%,#047857 100%); color: #fff; border-radius: 16px; padding: 2.25rem 2rem; margin: 1.5rem 0; display: flex; gap: 2rem; align-items: center; }
-    .pharma-hero-logo { flex-shrink: 0; width: 120px; height: 80px; object-fit: contain; filter: drop-shadow(0 2px 8px rgba(0,0,0,.35)); }
+    .pharma-hero { background: linear-gradient(135deg,#064e3b 0%,#065f46 60%,#047857 100%); color: #fff; border-radius: 16px; padding: 2.1rem 1.9rem; margin: 1.4rem 0; display: flex; gap: 1.8rem; align-items: center; }
+    .pharma-hero-logo { flex-shrink: 0; width: 112px; height: 76px; object-fit: contain; filter: drop-shadow(0 2px 8px rgba(0,0,0,.35)); }
     .pharma-hero-body { flex: 1; min-width: 0; }
-    .pharma-hero h1 { margin: 0 0 .4rem; font-size: 2rem; letter-spacing: -.01em; }
-    .pharma-hero .version-badge { display: inline-block; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); border-radius: 20px; padding: .25rem .9rem; font-size: .85rem; font-weight: 700; margin-bottom: 1rem; letter-spacing: .03em; }
-    .pharma-hero p { margin: .5rem 0 1.25rem; opacity: .92; line-height: 1.6; max-width: 640px; }
-    @media (max-width: 600px) { .pharma-hero { flex-direction: column; align-items: flex-start; gap: 1rem; } .pharma-hero-logo { width: 90px; height: 60px; } }
-    .dl-btn { display: inline-block; background: #fff; color: #065f46; font-weight: 800; padding: .85rem 1.8rem; border-radius: 10px; text-decoration: none; font-size: 1.05rem; box-shadow: 0 2px 12px rgba(0,0,0,.18); transition: box-shadow .15s; }
+    .pharma-hero h1 { margin: 0 0 .35rem; font-size: 2rem; letter-spacing: -.01em; }
+    .pharma-hero .version-badge { display: inline-block; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); border-radius: 20px; padding: .22rem .85rem; font-size: .84rem; font-weight: 700; margin-bottom: .85rem; letter-spacing: .03em; }
+    .pharma-hero p { margin: .45rem 0 1.15rem; opacity: .93; line-height: 1.6; max-width: 650px; }
+    .dl-btn { display: inline-block; background: #fff; color: #065f46; font-weight: 800; padding: .82rem 1.65rem; border-radius: 10px; text-decoration: none; font-size: 1.02rem; box-shadow: 0 2px 12px rgba(0,0,0,.18); }
     .dl-btn:hover { box-shadow: 0 4px 18px rgba(0,0,0,.28); }
-    .dl-meta { margin-top: .7rem; font-size: .82rem; opacity: .8; }
-    .pharma-note { border-left: 4px solid #0284c7; padding: .8rem 1rem; background: #eff6ff; color: #1e3a5f; border-radius: 0 8px 8px 0; margin: 1.2rem 0; }
-    .pharma-warn { border-left: 4px solid #d97706; padding: .8rem 1rem; background: #fffbeb; color: #422006; border-radius: 0 8px 8px 0; margin: 1.2rem 0; }
+    .dl-btn-secondary { display: inline-block; background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.4); font-weight: 700; padding: .82rem 1.3rem; border-radius: 10px; text-decoration: none; font-size: .95rem; margin-left: .6rem; }
+    .dl-meta { margin-top: .7rem; font-size: .83rem; opacity: .85; }
+    .pharma-note { border-left: 4px solid #0284c7; padding: .85rem 1rem; background: #eff6ff; color: #1e3a5f; border-radius: 0 8px 8px 0; margin: 1.1rem 0; }
+    .pharma-warn { border-left: 4px solid #d97706; padding: .85rem 1rem; background: #fffbeb; color: #422006; border-radius: 0 8px 8px 0; margin: 1.1rem 0; }
+    .pharma-danger { border-left: 4px solid #dc2626; padding: .85rem 1rem; background: #fef2f2; color: #7f1d1d; border-radius: 0 8px 8px 0; margin: 1.1rem 0; }
     .bipro-table { width: 100%; border-collapse: collapse; }
-    .bipro-table th, .bipro-table td { padding: .7rem; text-align: left; border-bottom: 1px solid #d1d5db; vertical-align: top; }
-    .bipro-table th { width: 32%; color: #374151; font-weight: 700; }
-    .checksum-box { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px; padding: .75rem 1rem; font-family: monospace; font-size: .8rem; word-break: break-all; margin: .75rem 0; }
+    .bipro-table th, .bipro-table td { padding: .68rem; text-align: left; border-bottom: 1px solid #d1d5db; vertical-align: top; }
+    .bipro-table th { width: 30%; color: #374151; font-weight: 700; }
+    .checksum-box { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px; padding: .75rem 1rem; font-family: monospace; font-size: .82rem; word-break: break-all; margin: .65rem 0; }
     .step-list { counter-reset: step; list-style: none; padding: 0; }
-    .step-list li { counter-increment: step; padding: .45rem 0 .45rem 2.4rem; position: relative; }
-    .step-list li::before { content: counter(step); position: absolute; left: 0; top: .35rem; background: #047857; color: #fff; border-radius: 50%; width: 1.6rem; height: 1.6rem; line-height: 1.6rem; text-align: center; font-weight: 700; font-size: .82rem; }
-    .bipro-small { color: #475569; font-size: .94rem; }
-    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1rem 0; }
-    .feature-card { background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 10px; padding: 1rem 1.1rem; }
-    .feature-card h3 { margin: 0 0 .4rem; font-size: .97rem; color: #064e3b; }
-    .feature-card p { margin: 0; font-size: .9rem; color: #374151; line-height: 1.55; }
-    .faq-item { border-bottom: 1px solid #e5e7eb; padding: .9rem 0; }
+    .step-list li { counter-increment: step; padding: .42rem 0 .42rem 2.3rem; position: relative; }
+    .step-list li::before { content: counter(step); position: absolute; left: 0; top: .35rem; background: #047857; color: #fff; border-radius: 50%; width: 1.55rem; height: 1.55rem; line-height: 1.55rem; text-align: center; font-weight: 700; font-size: .8rem; }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .9rem; margin: 1rem 0; }
+    .feature-card { background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 10px; padding: .95rem 1.05rem; }
+    .feature-card h3 { margin: 0 0 .35rem; font-size: .96rem; color: #064e3b; }
+    .feature-card p { margin: 0; font-size: .89rem; color: #374151; line-height: 1.5; }
+    .start-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.1rem; margin: 1rem 0; }
+    .start-card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 1.2rem 1.3rem; }
+    .start-card h3 { margin: 0 0 .5rem; color: #064e3b; font-size: 1.05rem; }
+    .manual-box { background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 12px; padding: 1.2rem 1.4rem; margin: 1rem 0; }
+    .manual-actions { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: .85rem; }
+    .btn-manual-primary { display: inline-block; background: #047857; color: #fff; font-weight: 700; padding: .65rem 1.3rem; border-radius: 8px; text-decoration: none; font-size: .94rem; }
+    .btn-manual-secondary { display: inline-block; background: #fff; color: #047857; font-weight: 700; padding: .65rem 1.3rem; border-radius: 8px; text-decoration: none; font-size: .94rem; border: 1.5px solid #a7f3d0; }
+    .faq-item { border-bottom: 1px solid #e5e7eb; padding: .85rem 0; }
     .faq-item:last-child { border-bottom: none; }
-    .faq-q { font-weight: 700; color: #064e3b; margin: 0 0 .4rem; }
-    .faq-a { margin: 0; color: #374151; font-size: .95rem; line-height: 1.6; }
-    /* Nepali manual section */
-    .np-guide { border-top: 3px solid #047857; margin-top: 2.5rem; padding-top: 1.5rem; }
-    .np-guide > h2 { color: #064e3b; }
-    .np-toc { background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 10px; padding: 1rem 1.4rem 1rem 1.8rem; margin: .8rem 0 1.5rem; }
-    .np-toc p { margin: 0 0 .4rem; font-weight: 700; font-size: .9rem; color: #047857; }
-    .np-toc ol { margin: 0; padding-left: 1.2rem; }
-    .np-toc li { margin: .25rem 0; font-size: .92rem; }
-    .np-toc a { color: #065f46; text-decoration: none; }
-    .np-toc a:hover { text-decoration: underline; }
-    details.np-sec { border: 1px solid #d1fae5; border-radius: 10px; margin: .65rem 0; overflow: hidden; }
-    details.np-sec[open] { border-color: #6ee7b7; }
-    details.np-sec > summary { cursor: pointer; padding: .9rem 1.2rem; background: #f0fdf4; font-weight: 700; font-size: 1rem; list-style: none; display: flex; align-items: center; gap: .6rem; color: #064e3b; user-select: none; }
-    details.np-sec > summary::before { content: "▶"; font-size: .7rem; transition: transform .18s; color: #047857; flex-shrink: 0; }
-    details.np-sec[open] > summary::before { transform: rotate(90deg); }
-    details.np-sec > summary::-webkit-details-marker { display: none; }
-    .np-body { padding: 1rem 1.5rem 1.3rem; }
-    .np-body p, .np-body li { line-height: 1.65; }
-    .np-steps { list-style: none; padding: 0; margin: .5rem 0; }
-    .np-steps li { display: grid; grid-template-columns: 1.7rem 1fr; gap: .1rem .65rem; margin: .5rem 0; align-items: start; }
-    .np-steps li span.n { background: #047857; color: #fff; border-radius: 50%; width: 1.5rem; height: 1.5rem; display: flex; align-items: center; justify-content: center; font-size: .72rem; font-weight: 700; flex-shrink: 0; margin-top: .2rem; }
-    .np-note2 { border-left: 4px solid #0284c7; background: #eff6ff; padding: .65rem 1rem; border-radius: 0 6px 6px 0; margin: .7rem 0; color: #1e3a5f; font-size: .93rem; }
-    .np-warn2 { border-left: 4px solid #d97706; background: #fffbeb; padding: .65rem 1rem; border-radius: 0 6px 6px 0; margin: .7rem 0; color: #422006; font-size: .93rem; }
-    .np-tbl { width: 100%; border-collapse: collapse; margin: .5rem 0; font-size: .92rem; }
-    .np-tbl th, .np-tbl td { padding: .55rem .75rem; border-bottom: 1px solid #d1d5db; text-align: left; vertical-align: top; }
-    .np-tbl th { color: #374151; font-weight: 700; width: 36%; background: #f9fafb; }
-    .np-code { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 5px; padding: .2rem .55rem; font-family: monospace; font-size: .8rem; }
-    @media (max-width: 480px) { .np-body { padding: .85rem 1rem 1rem; } .pharma-hero { padding: 1.5rem 1.1rem; } .pharma-hero h1 { font-size: 1.5rem; } }
+    .faq-q { font-weight: 700; color: #064e3b; margin: 0 0 .35rem; }
+    .faq-a { margin: 0; color: #374151; font-size: .94rem; line-height: 1.58; }
+    @media (max-width: 640px) {
+      .pharma-hero { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.5rem 1.15rem; }
+      .pharma-hero h1 { font-size: 1.55rem; }
+      .pharma-hero-logo { width: 88px; height: 60px; }
+      .dl-btn-secondary { margin-left: 0; margin-top: .55rem; }
+      .bipro-table th { width: 40%; }
+    }
     @media print { site-header, site-footer { display: none; } }
   </style>
 </head>
@@ -82,717 +93,212 @@
 <main class="container article-content">
   <nav aria-label="Breadcrumb"><a href="index.html">Home</a> / BIPRO PharmaOne</nav>
 
-  <!-- HERO -->
+  <!-- 1. HERO -->
   <div class="pharma-hero">
-    <img src="bipro-logo.png" alt="BIPRO PharmaOne" class="pharma-hero-logo">
+    <img src="bipro-logo.png" alt="BIPRO PharmaOne" class="pharma-hero-logo" width="112" height="76">
     <div class="pharma-hero-body">
       <div class="version-badge">v1.0.16 — Current Release</div>
       <h1>BIPRO PharmaOne</h1>
-      <p>Complete offline pharmacy management software for Windows — sales billing, purchases, inventory, accounting, controlled drug register, backup, and reports. Designed for retail pharmacies in Nepal. Includes a 30-day free trial.</p>
-      <a class="dl-btn" href="https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16/BIPRO_PharmaOne_Bundled_v1.0.16.exe" rel="noopener">
-        Download v1.0.16
-      </a>
-      <p class="dl-meta">Windows 10 / 11 (64-bit) &nbsp;·&nbsp; PostgreSQL 17.11-5 bundled &nbsp;·&nbsp; .NET 10 Runtime bundled &nbsp;·&nbsp; No internet required after install</p>
+      <p>Single-PC, offline pharmacy ERP for Windows — cash &amp; credit sales, FEFO batch inventory, double-entry accounting, controlled drug register, A4/80mm/58mm CHALLAN printing, and optional MediPro <code>.trn</code> opening-balance migration. Includes a <strong>30-day free trial</strong>.</p>
+      <div>
+        <a class="dl-btn" href="https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16/BIPRO_PharmaOne_Bundled_v1.0.16.exe" rel="noopener">
+          Download v1.0.16 (425.27 MiB)
+        </a>
+        <a class="dl-btn-secondary" href="bipro-pharmaone-user-manual-ne.html" target="_blank" rel="noopener">
+          Nepali User Manual
+        </a>
+      </div>
+      <p class="dl-meta">Windows 10 / 11 (64-bit x64) &nbsp;·&nbsp; PostgreSQL 17.11-5 &amp; .NET 10 bundled &nbsp;·&nbsp; Offline daily operation (internet needed only for download &amp; email activation)</p>
     </div>
   </div>
 
-  <!-- OVERVIEW -->
+  <!-- 2. PRODUCT OVERVIEW -->
   <section class="article-section">
-    <h2>What is BIPRO PharmaOne?</h2>
-    <p>BIPRO PharmaOne is a single-PC, fully offline retail pharmacy ERP (Enterprise Resource Planning) application built for Nepal. All pharmacy data is stored in a secure local PostgreSQL database on your own computer. No cloud account, no internet subscription, and no third-party server receives your pharmacy data during normal operation.</p>
-    <p>The application is built with .NET 10 and PostgreSQL 17 and runs on Windows 10 and Windows 11 (64-bit). Both the database engine and the .NET runtime are bundled in the installer — customers do not need to install or configure any software separately.</p>
-    <p class="pharma-note"><strong>Regulatory note:</strong> Sales documents are labelled CHALLAN (चालान). BIPRO PharmaOne is not IRD-approved, CBMS-certified, DDA-approved, or an authorised VAT billing system. Live CBMS transmission is not enabled in this release. It is a local record-keeping and management tool for retail pharmacy operations.</p>
+    <h2>Product Overview</h2>
+    <p><strong>BIPRO PharmaOne</strong> is a unified retail pharmacy management application built for Nepal. All pharmacy records live locally on your PC inside <strong>PostgreSQL 17.11</strong>. Regular pharmacy operation is completely standalone — <strong>MediPro and SQL Server are not required</strong>.</p>
+    <p class="pharma-note"><strong>Regulatory Disclaimer:</strong> Sales documents are labelled <strong>CHALLAN (चालान)</strong>. BIPRO PharmaOne is <strong>not</strong> IRD-approved, CBMS-certified, DDA-approved, or an authorized VAT billing system. Live CBMS transmission is not enabled in this release. It is a local pharmacy record-keeping and management application.</p>
   </section>
 
-  <!-- FEATURES -->
+  <!-- 3. KEY FEATURES -->
   <section class="article-section">
-    <h2>Features</h2>
+    <h2>Key Features</h2>
     <div class="feature-grid">
       <div class="feature-card">
-        <h3>Sales and Billing</h3>
-        <p>Cash and credit sales with FEFO batch allocation. Challan printing (A4 and 80 mm thermal). Full sales history, cancellations, and reversals. Post-expiry dashboard and billing access retained.</p>
+        <h3>Cash &amp; Credit Sales</h3>
+        <p>POS billing with FEFO batch allocation, full/partial payment rules, and keyboard-first shortcuts (F2/F3).</p>
       </div>
       <div class="feature-card">
-        <h3>Purchase Management</h3>
-        <p>Cash and credit purchases with inline supplier quick-add. Duplicate detection. Purchase receipt numbers (PRN). Full purchase history. Discard unfinalized drafts. Credit note processing.</p>
+        <h3>Cash &amp; Credit Purchases</h3>
+        <p>Batch-wise purchase entry (F7), inline supplier add, PRN numbering, and draft discard support.</p>
       </div>
       <div class="feature-card">
-        <h3>Inventory and Batch Tracking</h3>
-        <p>FEFO (First Expiry First Out) stock allocation. Batch-level stock and cost tracking. Expiry monitoring with EXPIRED / NEAR_EXPIRY / VALID classification. Physical stock counts. Reorder level alerts. Low stock and dead stock reports.</p>
+        <h3>Sales &amp; Purchase Returns</h3>
+        <p>Invoice-linked customer returns and supplier debit-note returns with exact batch cost and stock reversal.</p>
       </div>
       <div class="feature-card">
-        <h3>Supplier and Customer Management</h3>
-        <p>Unified party master — same PAN/VAT links customer and supplier records. Customer and supplier ledgers, outstanding dues, and statement generation. Advance payment and receipt processing. Credit limit and payment rules.</p>
+        <h3>Batch, Expiry &amp; FEFO Inventory</h3>
+        <p>First-Expiry-First-Out allocation, expiry alerts, physical stock counts, and stock adjustments.</p>
       </div>
       <div class="feature-card">
-        <h3>Sales and Purchase Returns</h3>
-        <p>Sales returns linked to original invoice line items — exact batch and cost reversal. Purchase returns with debit note and batch restoration. Supplier claim and claim recovery register.</p>
+        <h3>Supplier &amp; Customer Management</h3>
+        <p>Unified party master, outstanding AP/AR tracking, credit limits, and party ledger statements.</p>
       </div>
       <div class="feature-card">
-        <h3>Accounting and Double Entry</h3>
-        <p>Full double-entry general ledger. Automatic journal posting on every transaction (sale, purchase, return, receipt, payment, expense). Closed-period protection. Trial balance, profit and loss, and balance sheet.</p>
+        <h3>Receipts, Payments &amp; Expenses</h3>
+        <p>Customer receipts (F4), supplier payments, expenses, other income, and cash/bank fund transfers.</p>
       </div>
       <div class="feature-card">
-        <h3>Finance and Cash Management</h3>
-        <p>Customer receipts, supplier payments, expense records, other income. Fund transfers between payment methods. Cash, bank, and digital payment tracking. Day book, cash book, and bank book.</p>
+        <h3>Double-Entry Accounting</h3>
+        <p>Automatic balanced journal posting for every transaction, Trial Balance, Profit &amp; Loss, and Balance Sheet.</p>
       </div>
       <div class="feature-card">
-        <h3>Reports and Analytics</h3>
-        <p>Purchase book, sales book, VAT register, party statements, inventory valuation, gross profit, payment method reconciliation. Daily summary and operational dashboard KPIs.</p>
+        <h3>Financial &amp; Inventory Reports</h3>
+        <p>Sales/Purchase books, VAT register, gross profit, inventory valuation, and daily closing summaries.</p>
       </div>
       <div class="feature-card">
-        <h3>Controlled Drug Register (CDR)</h3>
-        <p>Automatic dispensing entries posted on sale finalization. Automatic receipt entries posted on purchase finalization. Nepal DDA schedule A–D controlled substances only. Each entry is immutable after save. Manual corrections via ADJUSTMENT entries.</p>
+        <h3>Controlled Drug Register</h3>
+        <p>Automatic receipt and dispensing logs for controlled medicines, immutable after save with manual ADJUSTMENT corrections.</p>
       </div>
       <div class="feature-card">
         <h3>Prescription Management</h3>
-        <p>Immutable prescription records with product linkage. Prescription register for controlled drug dispensing traceability.</p>
+        <p>Immutable prescription records linked to products for controlled-substance dispensing traceability.</p>
       </div>
       <div class="feature-card">
-        <h3>Backup and Restore</h3>
-        <p>Daily automatic backup (last 30 kept). Manual backup on demand. Backups saved to <code>%LOCALAPPDATA%\BIPRO PharmaOne\Backups</code>. Pre-upgrade backup created automatically before every version upgrade. Restore workflow with verified integrity check.</p>
+        <h3>A4 &amp; Thermal Printing</h3>
+        <p>CHALLAN layouts for A4, 80 mm thermal, and 58 mm thermal paper with ORIGINAL/COPY tracking and reprint logs.</p>
       </div>
       <div class="feature-card">
-        <h3>Printing and Documents</h3>
-        <p>A4 and 80 mm thermal cash memo printing. Official print mark (ORIGINAL / COPY). Reprint history. Report printing. Keyboard shortcuts for fast workflow (F1–F12).</p>
+        <h3>Backup &amp; Restore</h3>
+        <p>Automatic daily backups, manual <code>.pgdump</code> backups, pre-upgrade safety backups, and verified restore.</p>
       </div>
       <div class="feature-card">
-        <h3>Business Settings</h3>
-        <p>Business profile (name, address, PAN/VAT, drug licence). Fiscal year management. Product categories, manufacturers, generics. CBMS configuration page (mock mode; live IRD transmission not enabled).</p>
+        <h3>Optional MediPro Migration</h3>
+        <p>One-click <code>.trn</code> opening-balance import from local SQL Server 2008/2008 R2 with reconciliation and cleanup.</p>
       </div>
       <div class="feature-card">
-        <h3>Licensing and Activation</h3>
-        <p>30-day free trial included. RSA-2048 offline license with device binding. Email-based activation via admin@bimalpharmacy.com.np. Annual license with 30-day renewal reminder. Post-expiry: Dashboard and Sales Billing always accessible.</p>
+        <h3>Offline Licensing</h3>
+        <p>30-day free trial followed by RSA-2048 device-bound offline license via email activation.</p>
       </div>
     </div>
   </section>
 
-  <!-- SYSTEM REQUIREMENTS -->
+  <!-- 4. TWO WAYS TO GET STARTED -->
   <section class="article-section">
-    <h2>System requirements</h2>
+    <h2>Two Ways to Get Started</h2>
+    <div class="start-grid">
+      <div class="start-card">
+        <h3>Option A: Regular Pharmacy (New Setup)</h3>
+        <ol class="step-list">
+          <li>Install <code>BIPRO_PharmaOne_Bundled_v1.0.16.exe</code> and complete the First-Run Setup Wizard.</li>
+          <li>Add medicines, suppliers, customers, and opening stock/balances inside BIPRO.</li>
+          <li>Begin daily billing, purchases, inventory, and accounting immediately.</li>
+        </ol>
+        <p class="pharma-note" style="margin-bottom:0;"><strong>No MediPro or SQL Server required:</strong> PostgreSQL 17.11 is bundled and handles everything.</p>
+      </div>
+      <div class="start-card">
+        <h3>Option B: Existing MediPro Pharmacy (Optional)</h3>
+        <ol class="step-list">
+          <li>Open <strong>Settings → Import from MediPro</strong> inside BIPRO.</li>
+          <li>Select your supported MediPro <code>.trn</code> (or <code>.bak</code>) backup file and click <strong>Start Import</strong>.</li>
+          <li>Confirm <strong>Replace Existing BIPRO Data</strong>, review exact reconciliation, and start operations (Dashboard refreshes automatically).</li>
+        </ol>
+        <p style="font-size:.9rem;color:#374151;">Automatically migrates medicines, manufacturers, batches, expiry dates, stock, suppliers, customers, and opening balances using your existing local SQL Server 2008/2008 R2 (required <strong>only</strong> for migration; no manual SQL restoration needed). Supports repeatable <strong>Trial Import</strong> and locked <strong>Final Cutover</strong>. Historical invoices remain in MediPro; original MediPro DB, EXE, and backup files are never modified.</p>
+        <p class="pharma-danger" style="margin-bottom:0;"><strong>Overwrite Warning:</strong> Confirming MediPro replacement atomically overwrites existing BIPRO operational data (products, batches, parties, sales, purchases, journals) while preserving users, licenses, settings, and statutory records.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SYSTEM REQUIREMENTS -->
+  <section class="article-section">
+    <h2>System Requirements</h2>
     <table class="bipro-table">
       <tbody>
-        <tr><th>Operating system</th><td>Windows 10 or Windows 11 (64-bit only)</td></tr>
-        <tr><th>Architecture</th><td>x64 (Intel or AMD 64-bit processor)</td></tr>
-        <tr><th>PostgreSQL</th><td>PostgreSQL 17.11-5 for Windows x64 — bundled with the installer. No separate database download or configuration needed.</td></tr>
-        <tr><th>.NET Runtime</th><td>.NET 10 Desktop Runtime for Windows x64 — bundled with the installer. No separate .NET download needed.</td></tr>
-        <tr><th>RAM</th><td>4 GB or more recommended</td></tr>
-        <tr><th>Disk space</th><td>Approximately 2 GB for the application and database engine. Additional space for your pharmacy database and daily backups.</td></tr>
-        <tr><th>Internet</th><td>Only needed to download the installer. The application runs fully offline after installation. No internet subscription required.</td></tr>
-        <tr><th>Printer</th><td>Any Windows-compatible printer. Sales challans print on A4 or 80 mm thermal paper. Reports and accounts print on A4.</td></tr>
+        <tr><th>Operating System</th><td>Windows 10 or Windows 11 (64-bit x64 — aligned with .NET 10 Desktop Runtime)</td></tr>
+        <tr><th>Database &amp; Runtime</th><td>PostgreSQL 17.11-5 &amp; .NET 10 Desktop Runtime (both bundled in the installer)</td></tr>
+        <tr><th>Hardware</th><td>64-bit x64 processor, 4 GB RAM or more, ~2 GB disk space plus database/backup storage</td></tr>
+        <tr><th>Connectivity</th><td>Offline for all daily operations; internet required only to download installer &amp; email activation</td></tr>
+        <tr><th>Printing</th><td>Windows-compatible printer supporting A4, 80 mm thermal, or 58 mm thermal CHALLAN layouts (physical hardware testing across individual printer models is not claimed)</td></tr>
+        <tr><th>Optional Migration</th><td>Existing local SQL Server 2008 / 2008 R2 is required <strong>only</strong> if importing a MediPro <code>.trn</code> backup</td></tr>
       </tbody>
     </table>
   </section>
 
-  <!-- DOWNLOAD -->
+  <!-- 6. DOWNLOAD & SHA-256 VERIFICATION -->
   <section class="article-section">
-    <h2>Download</h2>
-    <p>Download the current release installer for Windows x64. The installer includes PostgreSQL 17.11-5 and the .NET 10 Runtime — no separate downloads required.</p>
-    <a class="dl-btn" style="background:#047857;color:#fff;" href="https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16/BIPRO_PharmaOne_Bundled_v1.0.16.exe" rel="noopener">
-      Download BIPRO_PharmaOne_Bundled_v1.0.16.exe
-    </a>
-    <p style="margin-top:.7rem;font-size:.9rem;color:#475569;">Version: v1.0.16 &nbsp;|&nbsp; Windows x64 &nbsp;|&nbsp; 425.3 MB (445,924,941 bytes) &nbsp;|&nbsp; PostgreSQL 17.11-5 + .NET 10 bundled</p>
-    <h3>Verify the installer (recommended)</h3>
-    <p>Run this command in Windows PowerShell after downloading to verify the file is unmodified:</p>
+    <h2>Download &amp; SHA-256 Verification</h2>
+    <p>Download the unified Windows x64 installer (<a href="https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/tag/v1.0.16" rel="noopener">GitHub Release v1.0.16</a>):</p>
+    <p>
+      <a class="dl-btn" style="background:#047857;color:#fff;" href="https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16/BIPRO_PharmaOne_Bundled_v1.0.16.exe" rel="noopener">
+        Download BIPRO_PharmaOne_Bundled_v1.0.16.exe
+      </a>
+    </p>
+    <p style="font-size:.9rem;color:#475569;">Version: <strong>v1.0.16</strong> &nbsp;|&nbsp; Size: <strong>425.27 MiB (445,924,941 bytes)</strong> &nbsp;|&nbsp; PostgreSQL 17.11-5 + .NET 10 bundled</p>
     <div class="checksum-box">Get-FileHash BIPRO_PharmaOne_Bundled_v1.0.16.exe -Algorithm SHA256</div>
     <p>Expected SHA-256:</p>
     <div class="checksum-box" id="sha256-box">f653e81e69105ddc44df958fca29f83d082753de3072db8b4bcf80dbdae88da4</div>
-    <p>A mismatch means the file was corrupted or modified in transit. Do not run a file that does not match the expected checksum.</p>
-    <p><a href="SHA256SUMS.txt">Full checksum list (SHA256SUMS.txt)</a></p>
-    <h3>What is in v1.0.16</h3>
-    <ul>
-      <li><strong>Independent regular pharmacy operation:</strong> Runs standalone on PostgreSQL 17.11 — MediPro and SQL Server are <strong>not</strong> required for regular pharmacy use.</li>
-      <li><strong>Optional MediPro <code>.trn</code> / <code>.bak</code> import (<code>Settings → Import from MediPro</code>):</strong> Automatic opening stock and opening balance migration with repeatable BIPRO operational data replacement, pre-replacement PostgreSQL backup, exact reconciliation, final-cutover lock, and automatic temporary SQL database cleanup. <em>Warning: confirming MediPro replacement overwrites existing BIPRO operational data (while preserving users, licenses, settings, and statutory records).</em></li>
-      <li><strong>A4 &amp; 80 mm thermal printing + Dashboard refresh:</strong> Improved invoice printing reliability and automatic post-import refresh of Dashboard KPIs and operational screens.</li>
-      <li><strong>PostgreSQL security &amp; upgrade improvements:</strong> Verified <code>SCRAM-SHA-256</code> database authentication, schema migration <code>0075</code> sequence scaling fix, and preserved existing databases during normal upgrades.</li>
-      <li><strong>One edition for every customer:</strong> BIPRO PharmaOne Unified Edition — one installer, one feature set, with optional <em>Keep me signed in on this PC</em> (off by default).</li>
-    </ul>
+    <p><a href="SHA256SUMS.txt">Historical &amp; current checksum list (SHA256SUMS.txt)</a></p>
   </section>
 
-  <!-- INSTALLATION -->
+  <!-- 7. INSTALLATION & UPGRADE -->
   <section class="article-section">
-    <h2>Installation guide</h2>
-    <p>The installer handles all required components automatically. You do not need to install PostgreSQL or .NET separately.</p>
+    <h2>Installation &amp; Upgrade</h2>
     <ol class="step-list">
-      <li>Download <code>BIPRO_PharmaOne_Bundled_v1.0.16.exe</code> using the Download button above.</li>
-      <li>Optionally verify the SHA-256 checksum as shown above.</li>
-      <li>Right-click the installer and select <strong>Run as administrator</strong>, or accept the User Account Control (UAC) prompt if shown. PostgreSQL requires administrator rights to install as a Windows service.</li>
-      <li>Follow the setup wizard. PostgreSQL 17.11 and the .NET 10 Runtime install automatically in the background — you do not need to enter any database passwords or connection strings during installation.</li>
-      <li>When setup finishes, launch <strong>BIPRO PharmaOne</strong> from the Start Menu or the desktop shortcut.</li>
-      <li>On first launch, the <strong>First-Run Setup Wizard</strong> opens automatically.</li>
+      <li>Download <code>BIPRO_PharmaOne_Bundled_v1.0.16.exe</code> and verify its SHA-256 checksum.</li>
+      <li>Right-click the installer and select <strong>Run as administrator</strong> (required to configure the PostgreSQL 17 Windows service).</li>
+      <li>On a fresh install, launch BIPRO PharmaOne and complete the <strong>First-Run Setup Wizard</strong> (pharmacy profile, BIPRO administrator login, fiscal year, starting CHALLAN number).</li>
+      <li>On an <strong>upgrade</strong> from an earlier version, run the new installer in place — existing PostgreSQL databases, users, licenses, and settings are preserved, and a verified pre-upgrade backup is created before schema migrations (<code>0001</code>–<code>0075</code>). Upgrades may prompt once for the existing PostgreSQL administrator password.</li>
     </ol>
-
-    <h3>First-run setup wizard</h3>
-    <p>The first-run wizard runs only on a new installation. It collects your pharmacy information and creates your Administrator account.</p>
-    <ol class="step-list">
-      <li>Enter your <strong>Business Name</strong>, address, and phone number. Optionally enter your PAN/VAT number and drug licence number.</li>
-      <li>Create an <strong>Administrator username and password</strong>. This is your BIPRO application login — it is separate from Windows and from PostgreSQL. Choose a password you can remember; you will use it every day.</li>
-      <li>Set your active <strong>Fiscal Year</strong> (Nepali BS year).</li>
-      <li>Set your starting <strong>Cash Memo number</strong>.</li>
-      <li>The application database is created and initialized automatically. When the wizard finishes, the main Dashboard opens.</li>
-    </ol>
-    <p class="pharma-warn"><strong>Remember your Administrator password.</strong> If you forget it, recovery requires the maintenance-access credential which is set separately. Write your password down and store it securely.</p>
-
-    <h3>Upgrading from an earlier version</h3>
-    <p>Run the new installer over the existing installation. The installer:</p>
-    <ul>
-      <li>Detects the existing installation and upgrades application files in place.</li>
-      <li>Creates a verified backup of your database before applying any database changes.</li>
-      <li>Applies only new approved database migrations — existing data is never deleted or overwritten.</li>
-      <li>Preserves your business profile, products, purchases, sales, accounting journals, settings, and license.</li>
-    </ul>
-    <p class="pharma-warn"><strong>Never delete the PostgreSQL data directory or uninstall PostgreSQL during an upgrade.</strong> Your entire pharmacy database lives in the PostgreSQL data directory. Deleting it permanently destroys all your data. The installer does not delete PostgreSQL or its data under any normal upgrade scenario.</p>
+    <p class="pharma-warn"><strong>Important:</strong> Never uninstall PostgreSQL or delete its data directory during an upgrade.</p>
   </section>
 
-  <!-- FIRST-TIME CONFIGURATION -->
+  <!-- 8. LICENSING & ACTIVATION -->
   <section class="article-section">
-    <h2>First-time configuration</h2>
-    <p>After the first-run wizard completes, configure these settings before recording real transactions:</p>
-    <ol class="step-list">
-      <li><strong>Business profile:</strong> Go to <strong>Settings → Business Profile</strong>. Verify your pharmacy name, address, PAN/VAT, and drug licence number. These appear on printed challans.</li>
-      <li><strong>Fiscal year:</strong> Go to <strong>Settings → Fiscal Years</strong>. Confirm the active fiscal year matches your Nepal BS fiscal year.</li>
-      <li><strong>Products:</strong> Go to <strong>Inventory → Products</strong>. Add your medicines and products. Mark controlled substances with the Controlled Drug flag so they are automatically posted to the Controlled Drug Register.</li>
-      <li><strong>Suppliers and customers:</strong> Go to <strong>Parties → Suppliers</strong> and <strong>Parties → Customers</strong>. Add your suppliers first so they are available during purchase entry.</li>
-      <li><strong>Printer settings:</strong> Go to <strong>Settings → Printing</strong>. Select your default printer and paper size (A4 or 80 mm thermal). Print a test challan to verify the layout.</li>
-      <li><strong>Backup settings:</strong> Go to <strong>Settings → Database Backup</strong>. Confirm the backup folder. The application saves daily automatic backups. Copy backups to a USB drive or external disk regularly.</li>
-      <li><strong>Licensing:</strong> The application starts with a 30-day free trial. After the trial, use <strong>Activate License</strong> from the Dashboard to begin the activation process by email.</li>
-    </ol>
+    <h2>Licensing &amp; Activation</h2>
+    <p>Every new installation includes a machine-keyed <strong>30-day free trial</strong>. Afterward, click <strong>Activate License</strong> on the Dashboard and email the generated request to <strong>admin@bimalpharmacy.com.np</strong> to receive an offline RSA-2048 license key. After expiry, Dashboard and Sales Billing remain accessible while Purchase, Inventory, Returns, and Claims require renewal.</p>
   </section>
 
-  <!-- DAILY OPERATION -->
+  <!-- 9. FAQ -->
   <section class="article-section">
-    <h2>Daily operation guide</h2>
-
-    <h3>Recording a purchase</h3>
-    <ol class="step-list">
-      <li>Go to <strong>Purchases → New Purchase</strong> (or press <kbd>F7</kbd>).</li>
-      <li>Select or add the supplier. Enter the supplier invoice number and purchase date.</li>
-      <li>Add each medicine line: select product, enter batch number, expiry date, quantity, free quantity if applicable, and purchase rate.</li>
-      <li>Select payment method (Cash / Bank / Credit).</li>
-      <li>Click <strong>Finalize Purchase</strong>. Stock is posted to inventory, the supplier ledger is updated, and accounting journals are created automatically. If the purchase includes controlled drugs, CDR receipt entries are posted automatically.</li>
-    </ol>
-
-    <h3>Recording a sale (Cash Memo / Challan)</h3>
-    <ol class="step-list">
-      <li>Go to <strong>Sales → New Sale</strong> (or press <kbd>F2</kbd> for cash, <kbd>F3</kbd> for credit).</li>
-      <li>Optionally enter the customer name.</li>
-      <li>Search for each medicine and enter the quantity. The system allocates stock using FEFO — nearest-expiry batches are used first.</li>
-      <li>Apply discounts if applicable. Enter the payment method.</li>
-      <li>Click <strong>Finalize Cash Memo</strong>. The challan is printed automatically. Stock is deducted, the customer ledger is updated, and accounting journals are created. CDR dispensing entries are posted automatically for controlled drugs.</li>
-    </ol>
-
-    <h3>Returns</h3>
-    <ul>
-      <li><strong>Customer returns:</strong> Go to <strong>Sales → Sales Returns</strong>. Select the original invoice, choose the item and quantity to return. Batch stock and accounting are reversed exactly.</li>
-      <li><strong>Purchase returns:</strong> Go to <strong>Purchases → Purchase Returns</strong>. Select the original purchase. The supplier ledger and batch stock are updated.</li>
-    </ul>
-
-    <h3>Reports and accounts</h3>
-    <ul>
-      <li>Daily summary: <strong>Dashboard → Today's Work Report</strong></li>
-      <li>Sales book: <strong>Reports → Sales Book</strong></li>
-      <li>Purchase book: <strong>Reports → Purchase Book</strong></li>
-      <li>Inventory: <strong>Inventory → Inventory Valuation</strong> or <kbd>F8</kbd></li>
-      <li>Profit and loss: <strong>Accounts → Profit and Loss</strong></li>
-      <li>Balance sheet: <strong>Accounts → Balance Sheet</strong></li>
-      <li>Party statements: <strong>Parties → Customer / Supplier Statement</strong></li>
-    </ul>
-
-    <h3>Controlled Drug Register</h3>
-    <p>Go to <strong>Settings → Controlled Drug Register</strong> to view the full dispensing and receipt history for all controlled substances. Entries are posted automatically on every sale and purchase finalization. Manual ADJUSTMENT entries can be added if needed. No entry can be edited or deleted after save — this is required by Nepal DDA regulations.</p>
-
-    <h3>Backup</h3>
-    <p>Go to <strong>Settings → Database Backup</strong> to run a manual backup at any time. Automatic daily backups run in the background. Backup files are saved to <code>%LOCALAPPDATA%\BIPRO PharmaOne\Backups</code>. Copy these files to a USB drive, external disk, or another location regularly. The application keeps the last 30 automatic backups.</p>
-  </section>
-
-  <!-- DATA SAFETY -->
-  <section class="article-section">
-    <h2>Your data and backups</h2>
-    <p>BIPRO PharmaOne stores all pharmacy data in a local PostgreSQL database on your PC. No data is sent to any remote server during normal operation.</p>
-    <ul>
-      <li><strong>Database location:</strong> The PostgreSQL data directory is managed by the Windows PostgreSQL service. Do not move, rename, or delete this directory.</li>
-      <li><strong>Backup location:</strong> <code>%LOCALAPPDATA%\BIPRO PharmaOne\Backups</code> (for example <code>C:\Users\YourName\AppData\Local\BIPRO PharmaOne\Backups</code>). Backups are <code>.pgdump</code> files — do not delete them manually unless you have verified copies elsewhere.</li>
-      <li><strong>Upgrade safety:</strong> The installer creates a verified backup automatically before applying any database migrations. If the backup fails, the upgrade stops safely without touching the database.</li>
-      <li><strong>Restore procedure:</strong> To restore from a backup, go to <strong>Settings → Database Backup → Restore</strong>. Select the backup file. The application verifies the backup before restoring and reports any errors.</li>
-    </ul>
-    <p class="pharma-warn"><strong>Keep copies of your backups off the computer.</strong> If your PC fails, backups stored only on the same machine may be lost along with everything else. Copy backup files to a USB drive or external disk at least weekly.</p>
-  </section>
-
-  <!-- FREE TRIAL AND ACTIVATION -->
-  <section class="article-section">
-    <h2>Free trial and activation</h2>
-    <p>New installations of BIPRO PharmaOne start a <strong>30-day free trial</strong> automatically. No registration is required during the trial. The trial status is shown in the application status bar.</p>
-    <p>To activate after the trial:</p>
-    <ol class="step-list">
-      <li>Open the Dashboard and click <strong>Activate License</strong>.</li>
-      <li>The dialog generates an activation request containing your pharmacy name, installation identifier, and registration details.</li>
-      <li>Email this request to <strong>admin@bimalpharmacy.com.np</strong>.</li>
-      <li>After the owner reviews and approves the request, a signed license key is returned by email.</li>
-      <li>Paste the key in the same activation dialog to activate.</li>
-    </ol>
-    <p class="pharma-note"><strong>Privacy note:</strong> The activation request intentionally includes your pharmacy details and installation metadata so the owner can verify the request. This information is shared with admin@bimalpharmacy.com.np during the activation email exchange only. Normal day-to-day operation of the application does not send any data to any server.</p>
-    <p>License verification is performed <strong>offline</strong> using RSA-2048 device binding — no internet is needed for daily use after activation. A license is tied to this installation and cannot be transferred to a different machine without a new key.</p>
-    <p><strong>Post-expiry access:</strong> Dashboard and Sales Billing remain accessible after expiry. Purchase, Inventory, Returns, and Claims require a renewed license. Renewal reminders appear on the Dashboard starting 30 days before expiry.</p>
-  </section>
-
-  <!-- FAQ -->
-  <section class="article-section">
-    <h2>Frequently asked questions</h2>
-
+    <h2>Frequently Asked Questions</h2>
     <div class="faq-item">
-      <p class="faq-q">The installer asks for a password during installation. What do I enter?</p>
-      <p class="faq-a">The installer sets up PostgreSQL automatically. You are not asked to enter a PostgreSQL password. If a PostgreSQL-related dialog appears requesting a superuser password, it is from the standard PostgreSQL installer component — accept the default or leave it blank and click Next. For the BIPRO application Administrator password, the first-run wizard inside BIPRO will ask you to create your own username and password after installation is complete.</p>
+      <p class="faq-q">Do I need MediPro or SQL Server to use BIPRO PharmaOne?</p>
+      <p class="faq-a">No. Regular pharmacies run solely on the bundled PostgreSQL 17.11 database. SQL Server 2008/2008 R2 is only used if you choose the optional <strong>Settings → Import from MediPro</strong> migration.</p>
     </div>
-
     <div class="faq-item">
-      <p class="faq-q">I forgot my BIPRO Administrator password. How do I reset it?</p>
-      <p class="faq-a">Password reset requires the maintenance-access credential that is configured separately. Contact admin@bimalpharmacy.com.np for assistance. Do not uninstall BIPRO PharmaOne to try to reset the password — uninstalling does not reset the database password and may cause additional problems.</p>
+      <p class="faq-q">Does the installer or upgrade ask for a PostgreSQL password?</p>
+      <p class="faq-a">Fresh installations configure PostgreSQL credentials automatically with SCRAM-SHA-256 authentication — never use blank or weak default passwords. Upgrading an existing installation may request your existing PostgreSQL administrator password once so a pre-upgrade backup can be created safely.</p>
     </div>
-
     <div class="faq-item">
-      <p class="faq-q">I upgraded to a new version. Where is my data?</p>
-      <p class="faq-a">Your data is preserved. The installer upgrades only the application files and applies new database migrations safely. Your products, purchases, sales, accounting journals, settings, and license are all retained. If the upgrade applied successfully but you cannot see recent data, go to Settings → Database Backup and restore from the most recent backup.</p>
+      <p class="faq-q">What should I do if recent data appears missing after an upgrade?</p>
+      <p class="faq-a">Do <strong>not</strong> immediately overwrite your database with a restore. First diagnose the issue (verify the active Fiscal Year, date filters, database connection, and application logs), and create a fresh verified backup of the current state before attempting any restore.</p>
     </div>
-
     <div class="faq-item">
-      <p class="faq-q">The application says it cannot connect to the database. What should I do?</p>
-      <p class="faq-a">The PostgreSQL service may have stopped. Open Windows Services (search for "Services" in the Start Menu), find the PostgreSQL service (usually named "postgresql-x64-17"), and start it. Then relaunch BIPRO PharmaOne. If the service is running but the error persists, check that your Windows user account has not had its permissions changed.</p>
-    </div>
-
-    <div class="faq-item">
-      <p class="faq-q">I reinstalled Windows. How do I recover my data?</p>
-      <p class="faq-a">If you have backup files (<code>.pgdump</code> files from <code>%LOCALAPPDATA%\BIPRO PharmaOne\Backups</code> or from a USB drive), install BIPRO PharmaOne fresh on the new Windows installation. Then go to Settings → Database Backup → Restore and select your backup file to restore your pharmacy data.</p>
-    </div>
-
-    <div class="faq-item">
-      <p class="faq-q">My printer is not printing correctly. What do I do?</p>
-      <p class="faq-a">Go to Settings → Printing and verify the selected printer and paper size. For 80 mm thermal printing, select the thermal printer and choose Thermal (80 mm) paper. For A4 printing, choose your laser or inkjet printer and A4 paper. Print a test challan. Printer compatibility is tested with common laser and 80 mm thermal printers but cannot be verified for every model.</p>
-    </div>
-
-    <div class="faq-item">
-      <p class="faq-q">Can multiple computers share the same database?</p>
-      <p class="faq-a">BIPRO PharmaOne is a single-PC application. Multi-user network access from multiple computers is not available in the current version. All transactions are recorded from the one PC where the application is installed.</p>
-    </div>
-
-    <div class="faq-item">
-      <p class="faq-q">Does BIPRO PharmaOne submit bills to IRD or CBMS?</p>
-      <p class="faq-a">No. Live IRD/CBMS transmission is not enabled in this release. The CBMS settings page is included for future configuration. Sales documents are labelled CHALLAN and are not government-approved VAT invoices. BIPRO PharmaOne is a local pharmacy management tool, not a certified IRD billing system.</p>
-    </div>
-
-    <div class="faq-item">
-      <p class="faq-q">The 30-day trial has expired. Can I still use the application?</p>
-      <p class="faq-a">Yes, partially. After the trial expires, the Dashboard and Sales Billing remain fully accessible. Purchase entry, Inventory management, Returns, and Claims are restricted until a license is activated. Email admin@bimalpharmacy.com.np to begin the activation process.</p>
+      <p class="faq-q">Does BIPRO PharmaOne issue IRD-approved VAT invoices or sync with CBMS?</p>
+      <p class="faq-a">No. Sales documents are labelled <strong>CHALLAN</strong>. Live CBMS transmission is not enabled, and BIPRO PharmaOne is not IRD-approved, CBMS-certified, or DDA-approved.</p>
     </div>
   </section>
 
-  <!-- KNOWN LIMITATIONS -->
-  <section class="article-section">
-    <h2>Known limitations</h2>
-    <ul>
-      <li>Single-PC local setup only. Multi-user networking is not available in this version.</li>
-      <li>Sales documents are labelled CHALLAN, not VAT invoice. This application is not a substitute for a government-approved IRD billing system.</li>
-      <li>Printer compatibility is tested with common laser and thermal printers but not verified across all printer models.</li>
-      <li>Nepali BS date entry is supported for expiry fields. Full BS-calendar input for all date fields may be added in a future version.</li>
-      <li>Activation requires email exchange with the owner. There is no instant automated online activation in this release.</li>
-      <li>The 30-day trial is machine-keyed. Reinstalling on the same machine does not reset the trial period.</li>
-      <li>The Controlled Drug Register UNIQUE constraint on (reference_id, reference_table) is enforced at the application level only — the database table does not have a UNIQUE index on these columns in this release. Duplicate entries in a concurrent scenario (extremely unlikely on a single-PC installation) would require a manual ADJUSTMENT correction.</li>
-    </ul>
+  <!-- 10. NEPALI USER MANUAL -->
+  <section class="article-section" id="np-guide">
+    <h2>Nepali User Manual (नेपाली प्रयोगकर्ता पुस्तिका)</h2>
+    <div class="manual-box">
+      <p style="margin:0;">Detailed step-by-step instructions for installation, regular pharmacy operations, accounting, backup/restore, troubleshooting, licensing, and optional MediPro <code>.trn</code> migration are maintained in the separate Nepali User Manual (updated for <strong>v1.0.16</strong>).</p>
+      <div class="manual-actions">
+        <a class="btn-manual-primary" href="bipro-pharmaone-user-manual-ne.html" target="_blank" rel="noopener">View Manual (पुस्तिका हेर्नुहोस्)</a>
+        <a class="btn-manual-secondary" href="bipro-pharmaone-user-manual-ne.html" download="BIPRO_PharmaOne_UserManual_ne.html">Download Manual (डाउनलोड गर्नुहोस्)</a>
+      </div>
+    </div>
   </section>
 
-  <!-- SUPPORT -->
+  <!-- 11. SUPPORT & DISCLAIMER -->
   <section class="article-section">
-    <h2>Support and contact</h2>
-    <p>For technical support, licensing, and activation:</p>
+    <h2>Support &amp; Contact</h2>
     <ul>
       <li><strong>Email:</strong> admin@bimalpharmacy.com.np</li>
-      <li><strong>Phone:</strong> 056-593288</li>
+      <li><strong>Landline:</strong> ०५६-५९३२८८ (056-593288)</li>
       <li><strong>Address:</strong> Bimal Pharmacy, Cancer Hospital Road, Bharatpur-7, Chitwan</li>
     </ul>
-    <p>For activation requests, use the <strong>Activate License</strong> dialog in the Dashboard to generate your activation request and email it to the address above.</p>
   </section>
-
-  <!-- NEPALI MANUAL SECTION -->
-  <section class="article-section np-guide" id="np-guide">
-    <h2>नेपाली स्थापना तथा प्रयोगकर्ता पुस्तिका</h2>
-    <p>यो पुस्तिका BIPRO PharmaOne को स्थापनादेखि दैनिक सञ्चालनसम्मका सबै मूल कार्यहरू नेपालीमा वर्णन गर्छ।</p>
-
-    <section id="np-full-manual" style="background:#f0fdf4;border:1px solid #a7f3d0;border-radius:12px;padding:1.1rem 1.4rem;margin:1rem 0 1.5rem;">
-      <h3 style="margin:0 0 .4rem;font-size:1rem;color:#064e3b;">पूर्ण नेपाली प्रयोगकर्ता पुस्तिका</h3>
-      <p style="margin:0 0 .85rem;font-size:.93rem;color:#374151;">BIPRO PharmaOne को सम्पूर्ण नेपाली प्रयोगकर्ता पुस्तिका — स्थापना, लाइसेन्स, दैनिक सञ्चालन, खरिद, बिक्री, स्टक, वित्त, र लेखा।</p>
-      <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
-        <a href="bipro-pharmaone-user-manual-ne.html" target="_blank" rel="noopener"
-           style="display:inline-block;background:#047857;color:#fff;font-weight:700;padding:.6rem 1.3rem;border-radius:8px;text-decoration:none;font-size:.93rem;">
-          पुस्तिका हेर्नुहोस्
-        </a>
-        <a href="bipro-pharmaone-user-manual-ne.html" download="BIPRO_PharmaOne_UserManual_ne.html"
-           style="display:inline-block;background:#fff;color:#047857;font-weight:700;padding:.6rem 1.3rem;border-radius:8px;text-decoration:none;font-size:.93rem;border:1.5px solid #a7f3d0;">
-          डाउनलोड गर्नुहोस्
-        </a>
-      </div>
-    </section>
-
-    <div class="np-toc">
-      <p>विषयसूची</p>
-      <ol>
-        <li><a href="#np-intro">BIPRO PharmaOne के हो?</a></li>
-        <li><a href="#np-sysreq">System Requirements</a></li>
-        <li><a href="#np-install">स्थापना (Installation)</a></li>
-        <li><a href="#np-firstrun">पहिलो पटक सुरु गर्दा</a></li>
-        <li><a href="#np-login">Login र Security</a></li>
-        <li><a href="#np-products">Products र Stock Setup</a></li>
-        <li><a href="#np-purchase">खरिद प्रक्रिया (Purchase)</a></li>
-        <li><a href="#np-sales">बिक्री प्रक्रिया (Sales / Cash Memo)</a></li>
-        <li><a href="#np-returns">फिर्ता (Returns)</a></li>
-        <li><a href="#np-parties">Supplier र Customer</a></li>
-        <li><a href="#np-inventory">Inventory र FEFO</a></li>
-        <li><a href="#np-accounting">Accounting र Finance</a></li>
-        <li><a href="#np-cdr">Controlled Drug Register</a></li>
-        <li><a href="#np-reports">Reports</a></li>
-        <li><a href="#np-printing">Printing</a></li>
-        <li><a href="#np-backup">Backup र Restore</a></li>
-        <li><a href="#np-license">Trial र Activation</a></li>
-        <li><a href="#np-troubleshoot">Troubleshooting</a></li>
-        <li><a href="#np-support">Support</a></li>
-      </ol>
-    </div>
-
-    <!-- NP-1: INTRO -->
-    <details class="np-sec" id="np-intro" open>
-      <summary>१. BIPRO PharmaOne के हो?</summary>
-      <div class="np-body">
-        <p>BIPRO PharmaOne एउटा Windows desktop software हो जसले फार्मेसीको सम्पूर्ण कारोबार — खरिद, बिक्री, स्टक, वित्त, र लेखा — एकै ठाउँमा व्यवस्थापन गर्छ। यो software Nepal का retail pharmacy हरूका लागि बनाइएको छ।</p>
-        <p>सबै data तपाईँको आफ्नै computer मा PostgreSQL database मा सुरक्षित रूपमा भण्डारण हुन्छ। Internet नभई पनि पूर्ण रूपमा काम गर्छ।</p>
-        <table class="np-tbl">
-          <tbody>
-            <tr><th>Software</th><td>BIPRO PharmaOne v1.0.16</td></tr>
-            <tr><th>Technology</th><td>.NET 10, PostgreSQL 17, Windows Forms</td></tr>
-            <tr><th>License</th><td>Commercial — 30-day free trial included</td></tr>
-            <tr><th>Language</th><td>English interface (Nepali manual available)</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </details>
-
-    <!-- NP-2: SYSTEM REQUIREMENTS -->
-    <details class="np-sec" id="np-sysreq">
-      <summary>२. System Requirements (के चाहिन्छ?)</summary>
-      <div class="np-body">
-        <table class="np-tbl">
-          <tbody>
-            <tr><th>Operating System</th><td>Windows 10 वा Windows 11 (64-bit)</td></tr>
-            <tr><th>Processor</th><td>64-bit Intel वा AMD processor</td></tr>
-            <tr><th>RAM</th><td>४ GB वा बढी</td></tr>
-            <tr><th>Disk Space</th><td>२ GB (application) + database को लागि अतिरिक्त</td></tr>
-            <tr><th>PostgreSQL</th><td>Installer मा bundled — छुट्टै download गर्नु पर्दैन</td></tr>
-            <tr><th>.NET Runtime</th><td>Installer मा bundled — छुट्टै download गर्नु पर्दैन</td></tr>
-            <tr><th>Internet</th><td>Installer download का लागि मात्र; पछि offline काम गर्छ</td></tr>
-            <tr><th>Printer</th><td>Windows-compatible printer (A4 वा 80mm thermal)</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </details>
-
-    <!-- NP-3: INSTALLATION -->
-    <details class="np-sec" id="np-install">
-      <summary>३. स्थापना (Installation)</summary>
-      <div class="np-body">
-        <div class="np-warn2"><strong>ध्यान दिनुहोस्:</strong> यदि पहिले नै BIPRO PharmaOne install छ भने, upgrade गर्दा database र सबै data सुरक्षित रहन्छ। पुरानो version uninstall नगर्नुहोस्।</div>
-        <ol class="np-steps">
-          <li><span class="n">१</span><div>माथिको <strong>Download</strong> button बाट <code>BIPRO_PharmaOne_Bundled_v1.0.16.exe</code> file download गर्नुहोस्।</div></li>
-          <li><span class="n">२</span><div>File मा right-click गरेर <strong>Run as administrator</strong> click गर्नुहोस्। UAC prompt आए <strong>Yes</strong> click गर्नुहोस्।</div></li>
-          <li><span class="n">३</span><div>Setup wizard चल्छ। PostgreSQL 17 र .NET 10 automatically install हुन्छन् — कुनै password वा database setting manually गर्नु पर्दैन।</div></li>
-          <li><span class="n">४</span><div>Installation सकिएपछि Start Menu वा Desktop बाट <strong>BIPRO PharmaOne</strong> open गर्नुहोस्।</div></li>
-          <li><span class="n">५</span><div>नयाँ installation मा <strong>First-Run Setup Wizard</strong> automatically खुल्छ।</div></li>
-        </ol>
-        <div class="np-warn2"><strong>Upgrade गर्दा:</strong> नयाँ installer पुरानो installation माथि नै run गर्नुहोस्। Installer ले automatically पुरानो data backup लिन्छ र नयाँ updates apply गर्छ।</div>
-      </div>
-    </details>
-
-    <!-- NP-4: FIRST RUN -->
-    <details class="np-sec" id="np-firstrun">
-      <summary>४. पहिलो पटक सुरु गर्दा (First-Run Wizard)</summary>
-      <div class="np-body">
-        <p>नयाँ installation पछि पहिलो पटक BIPRO PharmaOne खोल्दा Setup Wizard खुल्छ:</p>
-        <ol class="np-steps">
-          <li><span class="n">१</span><div><strong>Business Name</strong> (Pharmacy को नाम), address, phone number भर्नुहोस्। PAN/VAT नम्बर र Drug Licence नम्बर optional छन्।</div></li>
-          <li><span class="n">२</span><div><strong>Administrator Username</strong> र <strong>Password</strong> बनाउनुहोस्। यो BIPRO को login हो — Windows password होइन। Password याद राख्नुहोस्।</div></li>
-          <li><span class="n">३</span><div><strong>Fiscal Year</strong> set गर्नुहोस् (Nepal BS year)।</div></li>
-          <li><span class="n">४</span><div>Starting <strong>Cash Memo Number</strong> set गर्नुहोस्।</div></li>
-          <li><span class="n">५</span><div>Wizard सकिएपछि main Dashboard खुल्छ।</div></li>
-        </ol>
-        <div class="np-warn2"><strong>Password भुल्नु भयो भने:</strong> Recovery को लागि maintenance credential चाहिन्छ। admin@bimalpharmacy.com.np मा सम्पर्क गर्नुहोस्।</div>
-      </div>
-    </details>
-
-    <!-- NP-5: LOGIN -->
-    <details class="np-sec" id="np-login">
-      <summary>५. Login र Security</summary>
-      <div class="np-body">
-        <p>BIPRO PharmaOne खोल्दा Administrator username र password माग्छ। ५ पटक गलत password हाल्दा account temporarily lock हुन्छ।</p>
-        <p>Password change गर्न: <strong>Settings → Change Password</strong>।</p>
-        <div class="np-note2">BIPRO को Administrator account PostgreSQL database को superuser account होइन। यी दुई छुट्टाछुट्टै accounts हुन्।</div>
-      </div>
-    </details>
-
-    <!-- NP-6: PRODUCTS -->
-    <details class="np-sec" id="np-products">
-      <summary>६. Products र Stock Setup</summary>
-      <div class="np-body">
-        <p>पहिलो पटक use गर्नु अघि आफ्ना medicines र products add गर्नुहोस्।</p>
-        <ol class="np-steps">
-          <li><span class="n">१</span><div><strong>Inventory → Products → Add New</strong> मा जानुहोस्।</div></li>
-          <li><span class="n">२</span><div>Medicine को नाम, Generic Name, Manufacturer, Category, र Pack Size भर्नुहोस्।</div></li>
-          <li><span class="n">३</span><div>Nepal DDA schedule मा पर्ने controlled substances का लागि <strong>"Controlled Drug"</strong> checkbox check गर्नुहोस्। यसले CDR मा automatically entry हुन्छ।</div></li>
-          <li><span class="n">४</span><div>Reorder Level set गर्नुहोस् — stock यो level भन्दा कम भएमा Low Stock alert आउँछ।</div></li>
-        </ol>
-        <p>Opening stock add गर्न: खरिद entry गर्दा Supplier Invoice Number मा <code>OP-</code> prefix use गर्नुहोस्।</p>
-      </div>
-    </details>
-
-    <!-- NP-7: PURCHASE -->
-    <details class="np-sec" id="np-purchase">
-      <summary>७. खरिद प्रक्रिया (Purchase Entry)</summary>
-      <div class="np-body">
-        <ol class="np-steps">
-          <li><span class="n">१</span><div><strong>Purchases → New Purchase</strong> (वा <kbd>F7</kbd>) मा जानुहोस्।</div></li>
-          <li><span class="n">२</span><div>Supplier छान्नुहोस्। नयाँ supplier थप्न <strong>Add New</strong> click गर्नुहोस्।</div></li>
-          <li><span class="n">३</span><div>Supplier Invoice Number र Purchase Date भर्नुहोस्।</div></li>
-          <li><span class="n">४</span><div>प्रत्येक medicine line थप्नुहोस्: Product, Batch Number, Expiry Date, Quantity, Free Quantity, Purchase Rate।</div></li>
-          <li><span class="n">५</span><div>Payment Method छान्नुहोस्: Cash, Bank, वा Credit।</div></li>
-          <li><span class="n">६</span><div><strong>Finalize Purchase</strong> click गर्नुहोस्। Stock, supplier ledger र accounting automatically update हुन्छ। Controlled drugs को CDR receipt entry automatically post हुन्छ।</div></li>
-        </ol>
-        <div class="np-note2">Finalize गरेपछि खरिद edit हुँदैन। गल्ती भए Purchase Return गर्नुहोस्।</div>
-      </div>
-    </details>
-
-    <!-- NP-8: SALES -->
-    <details class="np-sec" id="np-sales">
-      <summary>८. बिक्री प्रक्रिया (Cash Memo / Challan)</summary>
-      <div class="np-body">
-        <ol class="np-steps">
-          <li><span class="n">१</span><div>Cash sale को लागि <strong>Sales → New Sale</strong> (वा <kbd>F2</kbd>), Credit sale को लागि <kbd>F3</kbd> press गर्नुहोस्।</div></li>
-          <li><span class="n">२</span><div>Customer नाम optional — Walk-in customer को लागि blank छाड्न मिल्छ।</div></li>
-          <li><span class="n">३</span><div>Medicine search गर्नुहोस् र quantity भर्नुहोस्। System ले FEFO (First Expiry First Out) अनुसार automatically batch allocate गर्छ — नजिकको expire हुने batch पहिले बिक्री हुन्छ।</div></li>
-          <li><span class="n">४</span><div>Discount लागू गर्नुहोस् (optional)। Payment method छान्नुहोस्।</div></li>
-          <li><span class="n">५</span><div><strong>Finalize Cash Memo</strong> click गर्नुहोस्। Challan print हुन्छ। Stock, customer ledger र accounting automatically update हुन्छ। Controlled drugs को CDR dispensing entry automatically post हुन्छ।</div></li>
-        </ol>
-        <div class="np-warn2">Sale finalize भएपछि edit गर्न मिल्दैन। गल्ती भए Sales Return गर्नुहोस्।</div>
-      </div>
-    </details>
-
-    <!-- NP-9: RETURNS -->
-    <details class="np-sec" id="np-returns">
-      <summary>९. फिर्ता (Returns)</summary>
-      <div class="np-body">
-        <p><strong>Customer Return (Sales Return):</strong></p>
-        <ol class="np-steps">
-          <li><span class="n">१</span><div><strong>Sales → Sales Returns</strong> मा जानुहोस्।</div></li>
-          <li><span class="n">२</span><div>Original invoice छान्नुहोस्।</div></li>
-          <li><span class="n">३</span><div>फिर्ता हुने item र quantity भर्नुहोस्।</div></li>
-          <li><span class="n">४</span><div><strong>Save Return</strong> click गर्नुहोस्। Batch stock र accounting automatically reverse हुन्छ।</div></li>
-        </ol>
-        <p><strong>Purchase Return:</strong></p>
-        <ol class="np-steps">
-          <li><span class="n">१</span><div><strong>Purchases → Purchase Returns</strong> मा जानुहोस्।</div></li>
-          <li><span class="n">२</span><div>Original purchase छान्नुहोस् र item select गर्नुहोस्।</div></li>
-          <li><span class="n">३</span><div><strong>Save Return</strong> click गर्नुहोस्। Supplier ledger update हुन्छ।</div></li>
-        </ol>
-      </div>
-    </details>
-
-    <!-- NP-10: PARTIES -->
-    <details class="np-sec" id="np-parties">
-      <summary>१०. Supplier र Customer व्यवस्थापन</summary>
-      <div class="np-body">
-        <p>Suppliers र Customers <strong>Parties</strong> menu बाट manage गर्नुहोस्।</p>
-        <ul>
-          <li><strong>Supplier add:</strong> Parties → Suppliers → Add New</li>
-          <li><strong>Customer add:</strong> Parties → Customers → Add New</li>
-          <li><strong>Party statement:</strong> Parties → Statement — कुनै पनि supplier वा customer को ledger हेर्न</li>
-          <li><strong>Outstanding dues:</strong> Parties → Outstanding — कुन customer ले कति बाँकी छ र कुन supplier लाई कति तिर्नु छ</li>
-        </ul>
-        <div class="np-note2">एउटै PAN/VAT number भएको customer र supplier एउटै Party मा जोडिन्छ।</div>
-      </div>
-    </details>
-
-    <!-- NP-11: INVENTORY -->
-    <details class="np-sec" id="np-inventory">
-      <summary>११. Inventory र FEFO</summary>
-      <div class="np-body">
-        <p><strong>FEFO (First Expiry, First Out):</strong> Sales finalize हुँदा system ले automatically सबैभन्दा चाँडो expire हुने batch पहिले allocate गर्छ।</p>
-        <ul>
-          <li><strong>Stock check:</strong> Inventory → Stock Balance — हाल कुन product कति stock छ</li>
-          <li><strong>Expiry monitoring:</strong> Inventory → Expiry Monitor — expire हुन लागेका batches</li>
-          <li><strong>Low stock alert:</strong> Dashboard मा low stock products देखिन्छ</li>
-          <li><strong>Stock adjustment:</strong> Inventory → Stock Adjustment — गल्ती सुधार्न वा expired stock write-off गर्न</li>
-          <li><strong>Physical count:</strong> Inventory → Stock Count — physical count गरेर system stock reconcile गर्न</li>
-          <li><strong>Inventory valuation:</strong> Inventory → Inventory Valuation (वा <kbd>F8</kbd>)</li>
-        </ul>
-      </div>
-    </details>
-
-    <!-- NP-12: ACCOUNTING -->
-    <details class="np-sec" id="np-accounting">
-      <summary>१२. Accounting र Finance</summary>
-      <div class="np-body">
-        <p>BIPRO PharmaOne मा double-entry accounting automatically हुन्छ — हर transaction मा balanced journal entry automatically post हुन्छ।</p>
-        <ul>
-          <li><strong>Customer receipt:</strong> Finance → Customer Receipt (वा <kbd>F4</kbd>) — customer ले payment दिएमा</li>
-          <li><strong>Supplier payment:</strong> Finance → Supplier Payment — supplier लाई payment गरेमा</li>
-          <li><strong>Expense:</strong> Finance → Expense — pharmacy को खर्च record गर्न</li>
-          <li><strong>Fund transfer:</strong> Finance → Fund Transfer — Cash/Bank बीच transfer</li>
-          <li><strong>Trial Balance:</strong> Accounts → Trial Balance</li>
-          <li><strong>Profit and Loss:</strong> Accounts → Profit and Loss</li>
-          <li><strong>Balance Sheet:</strong> Accounts → Balance Sheet</li>
-          <li><strong>Day Book:</strong> Accounts → Day Book</li>
-        </ul>
-      </div>
-    </details>
-
-    <!-- NP-13: CDR -->
-    <details class="np-sec" id="np-cdr">
-      <summary>१३. Controlled Drug Register (CDR)</summary>
-      <div class="np-body">
-        <p>Nepal DDA schedule A–D मा पर्ने controlled substances का लागि CDR automatically maintain हुन्छ।</p>
-        <ul>
-          <li>Sale finalize हुँदा dispensing entry automatically post हुन्छ।</li>
-          <li>Purchase finalize हुँदा receipt entry automatically post हुन्छ।</li>
-          <li>CDR entries immutable हुन्छन् — save भएपछि edit वा delete गर्न मिल्दैन।</li>
-          <li>गल्ती भए ADJUSTMENT entry use गर्नुहोस्: <strong>Settings → Controlled Drug Register → Add Correction</strong></li>
-        </ul>
-        <div class="np-warn2">CDR entry post हुन product को "Controlled Drug" flag checked हुनु पर्छ। Products setup गर्दा नबिर्सनुहोस्।</div>
-        <div class="np-note2">यदि CDR post गर्न कुनै technical error आयो भने application मा warning toast देखिन्छ। Sale/Purchase finalized भइसकेको हुन्छ — CDR Register page बाट manual correction add गर्नुहोस्।</div>
-      </div>
-    </details>
-
-    <!-- NP-14: REPORTS -->
-    <details class="np-sec" id="np-reports">
-      <summary>१४. Reports</summary>
-      <div class="np-body">
-        <table class="np-tbl">
-          <thead><tr><th>Report</th><th>कहाँ पाइन्छ</th></tr></thead>
-          <tbody>
-            <tr><td>Daily Summary</td><td>Dashboard → Today's Work Report</td></tr>
-            <tr><td>Sales Book</td><td>Reports → Sales Book</td></tr>
-            <tr><td>Purchase Book</td><td>Reports → Purchase Book</td></tr>
-            <tr><td>VAT Register</td><td>Reports → VAT Register</td></tr>
-            <tr><td>Inventory Valuation</td><td>Inventory → Valuation (वा F8)</td></tr>
-            <tr><td>Party Statement</td><td>Parties → Statement</td></tr>
-            <tr><td>Profit and Loss</td><td>Accounts → Profit and Loss</td></tr>
-            <tr><td>Balance Sheet</td><td>Accounts → Balance Sheet</td></tr>
-            <tr><td>Gross Profit</td><td>Accounts → Gross Profit</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </details>
-
-    <!-- NP-15: PRINTING -->
-    <details class="np-sec" id="np-printing">
-      <summary>१५. Printing</summary>
-      <div class="np-body">
-        <p>BIPRO PharmaOne ले A4 र 80 mm thermal paper दुवैमा print गर्न सक्छ।</p>
-        <ul>
-          <li><strong>Printer setup:</strong> Settings → Printing → Default Printer छान्नुहोस्।</li>
-          <li><strong>Paper size:</strong> A4 वा Thermal (80mm) छान्नुहोस्।</li>
-          <li><strong>Reprint:</strong> Sales → Sales History → Print — पहिलेको challan reprint गर्न।</li>
-          <li><strong>Print shortcut:</strong> <kbd>F9</kbd> — current view print गर्न।</li>
-        </ul>
-        <div class="np-note2">Thermal printer को लागि paper width 80mm set गर्नु पर्छ। Printer ले Windows मा correctly install भएको हुनु पर्छ।</div>
-      </div>
-    </details>
-
-    <!-- NP-16: BACKUP -->
-    <details class="np-sec" id="np-backup">
-      <summary>१६. Backup र Restore</summary>
-      <div class="np-body">
-        <p><strong>Automatic Backup:</strong> Application ले daily automatically backup लिन्छ। Last 30 backups सुरक्षित रहन्छन्।</p>
-        <p><strong>Manual Backup:</strong></p>
-        <ol class="np-steps">
-          <li><span class="n">१</span><div><strong>Settings → Database Backup</strong> मा जानुहोस्।</div></li>
-          <li><span class="n">२</span><div><strong>Backup Now</strong> click गर्नुहोस्।</div></li>
-          <li><span class="n">३</span><div>Backup file <code>%LOCALAPPDATA%\BIPRO PharmaOne\Backups</code> मा save हुन्छ।</div></li>
-        </ol>
-        <p><strong>Restore:</strong></p>
-        <ol class="np-steps">
-          <li><span class="n">१</span><div><strong>Settings → Database Backup → Restore</strong> मा जानुहोस्।</div></li>
-          <li><span class="n">२</span><div>Backup file select गर्नुहोस्।</div></li>
-          <li><span class="n">३</span><div>Confirm गर्नुहोस्। Application ले backup verify गरेर restore गर्छ।</div></li>
-        </ol>
-        <div class="np-warn2"><strong>महत्त्वपूर्ण:</strong> Backup files USB drive वा external disk मा copy गर्नुहोस्। Computer नै बिग्रिए एउटै machine मा भएका backup files पनि नष्ट हुन सक्छन्।</div>
-      </div>
-    </details>
-
-    <!-- NP-17: LICENSE -->
-    <details class="np-sec" id="np-license">
-      <summary>१७. Trial र Activation (v1.0.11)</summary>
-      <div class="np-body">
-        <p>नयाँ installation मा <strong>30-day free trial</strong> automatically सुरु हुन्छ। Trial status application को status bar मा देखिन्छ।</p>
-        <p><strong>Activation प्रक्रिया:</strong></p>
-        <ol class="np-steps">
-          <li><span class="n">१</span><div>Dashboard मा <strong>Activate License</strong> button click गर्नुहोस्।</div></li>
-          <li><span class="n">२</span><div>System ले activation request generate गर्छ।</div></li>
-          <li><span class="n">३</span><div>यो request <strong>admin@bimalpharmacy.com.np</strong> मा email गर्नुहोस्।</div></li>
-          <li><span class="n">४</span><div>Owner ले review गरेर license key email गर्छन्।</div></li>
-          <li><span class="n">५</span><div>License key Activate License dialog मा paste गरेर activate गर्नुहोस्।</div></li>
-        </ol>
-        <div class="np-note2">License offline RSA-2048 technology use गर्छ। Activate भएपछि internet नभई पनि काम गर्छ।</div>
-        <div class="np-warn2">Trial expire भएपछि: Dashboard र Sales Billing accessible रहन्छन्। Purchase, Inventory, Returns restricted हुन्छन्।</div>
-      </div>
-    </details>
-
-    <!-- NP-18: TROUBLESHOOT -->
-    <details class="np-sec" id="np-troubleshoot">
-      <summary>१८. Troubleshooting</summary>
-      <div class="np-body">
-        <table class="np-tbl">
-          <thead><tr><th>समस्या</th><th>समाधान</th></tr></thead>
-          <tbody>
-            <tr>
-              <td>Database connect हुँदैन</td>
-              <td>Windows Services मा "postgresql-x64-17" service start छ कि छैन check गर्नुहोस्। Start गर्नुहोस् र BIPRO restart गर्नुहोस्।</td>
-            </tr>
-            <tr>
-              <td>Password बिर्सें</td>
-              <td>admin@bimalpharmacy.com.np मा सम्पर्क गर्नुहोस्। BIPRO uninstall नगर्नुहोस्।</td>
-            </tr>
-            <tr>
-              <td>Printer print गर्दैन</td>
-              <td>Settings → Printing मा correct printer र paper size set छ कि check गर्नुहोस्। Windows मा printer correctly install छ कि verify गर्नुहोस्।</td>
-            </tr>
-            <tr>
-              <td>Stock negative देखिन्छ</td>
-              <td>Inventory → Negative Stock Reconciliation use गर्नुहोस्। Opening stock purchase entry add भएको छैन भने थप्नुहोस्।</td>
-            </tr>
-            <tr>
-              <td>Upgrade पछि data देखिँदैन</td>
-              <td>Settings → Database Backup → Restore बाट last backup restore गर्नुहोस्।</td>
-            </tr>
-            <tr>
-              <td>CDR entry post भएन</td>
-              <td>Application मा warning toast आउँछ। Settings → Controlled Drug Register बाट manually ADJUSTMENT entry add गर्नुहोस्।</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </details>
-
-    <!-- NP-19: SUPPORT -->
-    <details class="np-sec" id="np-support">
-      <summary>१९. Support र सम्पर्क</summary>
-      <div class="np-body">
-        <table class="np-tbl">
-          <tbody>
-            <tr><th>Email</th><td>admin@bimalpharmacy.com.np</td></tr>
-            <tr><th>Phone</th><td>056-593288</td></tr>
-            <tr><th>Address</th><td>Bimal Pharmacy, Cancer Hospital Road, Bharatpur-7, Chitwan</td></tr>
-          </tbody>
-        </table>
-        <p>Activation, license renewal, वा technical support को लागि email गर्नुहोस्।</p>
-      </div>
-    </details>
-
-  </section><!-- end np-guide -->
-
 </main>
 <site-footer></site-footer>
 </body>
