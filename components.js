@@ -49,10 +49,11 @@
 class SiteHeader extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
+      <a href="#main-content" class="skip-link">मुख्य सामग्रीमा जानुहोस्</a>
       <header class="branding-header">
         <a href="index.html" class="header-logo-link">
           <div class="logo-container">
-            <img src="logo.svg" alt="Bimal Pharmacy Logo">
+            <img src="logo.png" alt="Bimal Pharmacy Logo">
           </div>
           <div class="brand-text">
             <div class="site-name">बिमल फार्मेसी</div>
@@ -69,15 +70,35 @@ class SiteHeader extends HTMLElement {
       <nav class="navbar" id="mainNav" aria-label="Main Navigation">
         <ul class="nav-links">
           <li><a href="index.html">गृहपृष्ठ</a></li>
-          <li><a href="medical-guide.html">औषधी गाइड</a></li>
-          <li><a href="knowledge.html">स्वास्थ्य ज्ञान</a></li>
-          <li><a href="service.html">सेवाहरू</a></li>
-          <li><a href="/bipro-pharmaone">BIPRO PharmaOne</a></li>
+          <li class="dropdown">
+            <a href="service.html" aria-haspopup="true" aria-expanded="false">सेवाहरू <span class="nav-caret" aria-hidden="true">▾</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="cancer-medicine-guide.html">Cancer Medicines</a></li>
+              <li><a href="cold-chain-medicine-travel-storage.html">Cold Chain Medicines</a></li>
+              <li><a href="insurance.html">Insurance Information</a></li>
+              <li><a href="order.html">Android App Ordering</a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="knowledge.html" aria-haspopup="true" aria-expanded="false">स्वास्थ्य ज्ञान <span class="nav-caret" aria-hidden="true">▾</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="medical-guide.html">Medicine Guides</a></li>
+              <li><a href="chronic-disease-guide.html">Disease Guides</a></li>
+              <li><a href="medicine-safety.html">Patient Safety</a></li>
+              <li><a href="emergency.html">Emergency Information</a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="/bipro-pharmaone" aria-haspopup="true" aria-expanded="false">BIPRO PharmaOne <span class="nav-caret" aria-hidden="true">▾</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="/bipro-pharmaone">Features &amp; Overview</a></li>
+              <li><a href="/bipro-pharmaone#download">Download v1.0.16</a></li>
+              <li><a href="bipro-pharmaone-user-manual-ne.html">User Manual (नेपाली)</a></li>
+              <li><a href="/bipro-pharmaone#support">Support</a></li>
+            </ul>
+          </li>
           <li><a href="about.html">हाम्रो बारेमा</a></li>
-          <li><a href="emergency.html">आकस्मिक सेवा</a></li>
-          <li><a href="insurance.html">बीमा सुविधा</a></li>
           <li><a href="notice.html">सूचना</a></li>
-          <li><a href="order.html">अर्डर गर्नुहोस्</a></li>
           <li><a href="contact.html">सम्पर्क</a></li>
         </ul>
       </nav>

@@ -1,81 +1,53 @@
 ================================================================================
-BIPRO PharmaOne — Free Retail Pharmacy Management Software
-Edition: Public Clean Free Edition
-Version: 1.0.2
-Platform: Windows x64 (Windows 10 / 11 / Windows Server)
-Architecture: Offline Local PostgreSQL Database Engine
+BIPRO PharmaOne — Official Stable Production Release
+Version: 1.0.16 (v1.0.16-r2)
+Platform: Windows 10 / Windows 11 (64-bit x64)
+Architecture: Self-contained .NET 10 WinForms + Bundled PostgreSQL 17.11-5
 ================================================================================
 
 ABOUT BIPRO PHARMAONE
 ---------------------
-BIPRO PharmaOne is a keyboard-first, high-performance retail pharmacy management 
-and double-entry accounting software system designed specifically for pharmacies 
-operating in Nepal.
+BIPRO PharmaOne is a single-PC, offline retail pharmacy management and
+double-entry accounting ERP built for pharmacies in Nepal.
 
-It runs locally on your PC with full offline capabilities, ensuring fast transaction
-speeds, data privacy, and continuous operations without requiring an active internet
-connection.
-
+All pharmacy records (medicines, batches, sales, purchases, ledgers, and backups)
+live locally on your PC inside PostgreSQL 17.11. Daily pharmacy operations work
+completely offline; no separate .NET Runtime, SDK, or SQL Server is required for
+regular pharmacy use.
 
 CORE FEATURES
 -------------
-• Cash Sales & Credit Sales with instant FEFO batch allocations
-• Purchase entry with supplier discount and wholesale/retail pack conversion
-• Sales & Purchase Returns with exact batch costing traceability
-• Cash & Bank Receipts, Supplier Payments, and Operating Expense tracking
-• Comprehensive Double-Entry General Ledger, Trial Balance, Profit & Loss, Balance Sheet
-• Customer and Supplier Account Statements with transaction drill-down
-• Nepali Bikram Sambat (BS) date picker and conversion across all screens
-• F1 Quick Calculator with instant decimal financial arithmetic
-• Supplier Expiry and Breakage Claim Register with credit note / replacement recovery
-• Fast continuous medicine search without mouse dependency
-• Enter-first keyboard workflow for high-volume retail billing
-• Thermal (58mm / 80mm) and A4 Challan / Bill printing with customizable headers
-• Instant verified local PostgreSQL backup and restore tools
-• 53 verified database migrations (0001–0053) with zero balance discrepancy controls
+- Cash & Credit Sales (F2 / F3) with FEFO batch allocation
+- Cash & Credit Purchases (F7) with batch, expiry, MRP, and supplier payables
+- Sales & Purchase Returns (F10) with exact batch cost and stock reversal
+- Universal Stock Explorer (F6), expiry alerts, physical stock counts, adjustments
+- Double-Entry Accounting: Journals, General Ledger, Trial Balance, P&L, Balance Sheet
+- Customer Receipts (F4), Supplier Payments, Expenses, Cash/Bank Transfers
+- A4, 80 mm thermal, and 58 mm thermal CHALLAN printing with ORIGINAL/COPY tracking
+- Automated daily & pre-upgrade PostgreSQL backups (.pgdump) and verified restore
+- Optional one-click MediPro .trn / .bak opening-balance migration (Settings -> Import from MediPro)
+- 30-day free trial followed by offline RSA-2048 device-bound activation
 
+DOWNLOAD & INSTALLATION
+-----------------------
+1. Download the unified installer:
+   BIPRO_PharmaOne_Setup.exe (445,950,833 bytes / 425.29 MiB)
+   SHA-256: e6d4a4156ac3af7e34c862e8ecb63aac73d9af5c176ef77d6c507900ea786b67
+   GitHub Release: https://github.com/bimal-lamichhane/BIPRO_PHARMAONE_RELEASES/releases/tag/v1.0.16-r2
+   Official Page: https://www.bimalpharmacy.com.np/bipro-pharmaone
 
-SYSTEM REQUIREMENTS
--------------------
-• Operating System: 64-bit Windows 10, Windows 11, or Windows Server 2019+
-• Processor: x64 compatible processor
-• Database: PostgreSQL 17 (must be installed on localhost prior to running setup)
-• Storage: Local disk space for application files, PostgreSQL database, and backups
+2. Right-click BIPRO_PharmaOne_Setup.exe -> Run as administrator.
+   - Fresh PC: Silently installs & configures PostgreSQL 17.11-5 automatically.
+   - Existing installation: Preserves your PostgreSQL database, users, license,
+     and settings, and automatically recovers legacy bundled configuration metadata.
 
+REGULATORY NOTE
+---------------
+Sales documents are labelled CHALLAN. BIPRO PharmaOne is not IRD-approved,
+CBMS-certified, or DDA-approved.
 
-INSTALLATION INSTRUCTIONS
--------------------------
-1. Install PostgreSQL 17 for Windows:
-   - Download the official PostgreSQL 17 Windows installer from: https://www.postgresql.org/download/windows/
-   - Run the PostgreSQL installer with default settings (port 5432, user 'postgres').
-   - Keep note of your administrative postgres password.
-   - Note: The BIPRO PharmaOne setup requires PostgreSQL to be present before installation begins.
-
-2. Run BIPRO PharmaOne Installer:
-   - Download 'BIPRO_PharmaOne_Free_Setup_v1.0.2.exe' from the official GitHub Release (https://github.com/juction4love/bimalpharmacy/releases/tag/v1.0.2) or https://www.bimalpharmacy.com.np/bipro-pharmaone.html.
-   - Run 'BIPRO_PharmaOne_Free_Setup_v1.0.2.exe' as Administrator.
-   - The installer verifies PostgreSQL presence, copies application binaries, provisions the local database schema (53 migrations), and securely configures credentials in Windows Credential Manager.
-
-3. First-Run Setup:
-   - Launch BIPRO PharmaOne from the Desktop shortcut or Start Menu.
-   - On first launch, enter your pharmacy name, address, phone number, and optional PAN/DDA details.
-   - Your local pharmacy system is immediately ready for use!
-
-
-DATA SAFETY & BACKUP RESPONSIBILITY
------------------------------------
-All pharmacy business data (medicines, stock, sales, accounts) is stored 100% locally
-on your machine inside your local PostgreSQL database. 
-
-It is the sole responsibility of the pharmacy operator to maintain regular backups.
-You can create instant backups anytime directly inside BIPRO PharmaOne via 
-Settings / Backup or by pressing the Backup button.
-
-We strongly recommend copying your backup files regularly to a secure external USB 
-drive or external storage device.
-
-
-SUPPORT & UPDATES
------------------
-For documentation, user guides, and new releases, visit:
-https://www.bimalpharmacy.com.np/bipro-pharmaone.html
+SUPPORT & DOCUMENTATION
+-----------------------
+Website & Nepali User Manual: https://www.bimalpharmacy.com.np/bipro-pharmaone
+Email: admin@bimalpharmacy.com.np | Landline: 056-593288
+================================================================================

@@ -63,12 +63,12 @@
     .step-list { counter-reset: step; list-style: none; padding: 0; }
     .step-list li { counter-increment: step; padding: .42rem 0 .42rem 2.3rem; position: relative; }
     .step-list li::before { content: counter(step); position: absolute; left: 0; top: .35rem; background: #047857; color: #fff; border-radius: 50%; width: 1.55rem; height: 1.55rem; line-height: 1.55rem; text-align: center; font-weight: 700; font-size: .8rem; }
-    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .9rem; margin: 1rem 0; }
-    .feature-card { background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 10px; padding: .95rem 1.05rem; }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: .9rem; margin: 1rem 0; }
+    .feature-card { background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 10px; padding: .95rem 1.05rem; min-width: 0; }
     .feature-card h3 { margin: 0 0 .35rem; font-size: .96rem; color: #064e3b; }
     .feature-card p { margin: 0; font-size: .89rem; color: #374151; line-height: 1.5; }
-    .start-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.1rem; margin: 1rem 0; }
-    .start-card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 1.2rem 1.3rem; }
+    .start-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 1.1rem; margin: 1rem 0; }
+    .start-card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 1.2rem 1.3rem; min-width: 0; }
     .start-card h3 { margin: 0 0 .5rem; color: #064e3b; font-size: 1.05rem; }
     .manual-box { background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 12px; padding: 1.2rem 1.4rem; margin: 1rem 0; }
     .manual-actions { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: .85rem; }
@@ -84,6 +84,12 @@
     .arch-step-title { display: block; font-weight: 700; font-size: .95rem; color: #064e3b; line-height: 1.35; }
     .arch-arrow { display: flex; align-items: center; justify-content: center; font-weight: 800; color: #047857; font-size: 1.2rem; padding: 0 .15rem; }
     @media (max-width: 640px) {
+      main.container.article-content { width: 100%; max-width: 100%; padding-left: 1rem; padding-right: 1rem; }
+      .article-section, .pharma-hero, .pharma-hero-body { min-width: 0; max-width: 100%; }
+      .pharma-hero .version-badge { white-space: normal; max-width: 100%; line-height: 1.35; }
+      .dl-btn, .dl-btn-secondary { max-width: 100%; white-space: normal; text-align: center; }
+      .bipro-table { display: block; width: 100%; overflow-x: auto; }
+      code { overflow-wrap: anywhere; word-break: break-word; }
       .pharma-hero { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.5rem 1.15rem; }
       .pharma-hero h1 { font-size: 1.55rem; }
       .pharma-hero-logo { width: 88px; height: 60px; }
@@ -94,10 +100,11 @@
     }
     @media print { site-header, site-footer { display: none; } }
   </style>
+  <link rel="icon" type="image/png" href="logo.png">
 </head>
 <body>
 <site-header></site-header>
-<main class="container article-content">
+<main id="main-content" class="container article-content">
   <nav aria-label="Breadcrumb"><a href="index.html">Home</a> / BIPRO PharmaOne</nav>
 
   <!-- 1. HERO -->
@@ -272,7 +279,7 @@
   </section>
 
   <!-- 6. DOWNLOAD & SHA-256 VERIFICATION -->
-  <section class="article-section">
+  <section class="article-section" id="download">
     <h2>Download &amp; SHA-256 Verification</h2>
     <p>Download the unified Windows x64 installer (<a href="https://github.com/bimal-lamichhane/BIPRO_PHARMAONE_RELEASES/releases/tag/v1.0.16-r2" rel="noopener">GitHub Release v1.0.16-r2</a>):</p>
     <p>
@@ -339,7 +346,7 @@
   </section>
 
   <!-- 11. SUPPORT & DISCLAIMER -->
-  <section class="article-section">
+  <section class="article-section" id="support">
     <h2>Support &amp; Contact</h2>
     <ul>
       <li><strong>Email:</strong> admin@bimalpharmacy.com.np</li>

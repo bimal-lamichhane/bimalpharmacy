@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BIPRO PharmaOne — प्रयोगकर्ता मार्गदर्शिका</title>
+<meta name="description" content="BIPRO PharmaOne v1.0.16 नेपाली प्रयोगकर्ता मार्गदर्शिका — संस्थापन, बिक्री, खरिद, स्टक, लेखा, र बैकअप निर्देशन।">
+<link rel="canonical" href="https://www.bimalpharmacy.com.np/bipro-pharmaone-user-manual-ne">
+<link rel="icon" type="image/png" href="logo.png">
 <style>
 :root {
   --primary: #16a34a;
@@ -103,13 +106,20 @@ main {
 }
 @media (max-width: 768px) {
   .sidebar { display: none; }
-  main { margin-left: 0; padding: 24px 20px; }
+  .cover { padding: 36px 18px; min-height: auto; }
+  .cover .logo-box { padding: 18px 20px; max-width: 100%; }
+  .cover .product-name { font-size: 28px; }
+  .cover h1 { font-size: 22px; }
+  .cover .meta { max-width: 100%; overflow-wrap: anywhere; }
+  main { margin-left: 0; padding: 24px 16px; max-width: 100%; }
+  .field-table { display: block; overflow-x: auto; max-width: 100%; }
+  code, pre { overflow-wrap: anywhere; word-break: break-word; }
 }
 
 /* Typography */
-h1 { font-size: 30px; font-weight: 700; color: #0f172a; border-bottom: 3px solid var(--primary); padding-bottom: 12px; margin: 48px 0 20px; }
-h1:first-child { margin-top: 0; }
-h2 { font-size: 22px; font-weight: 700; color: #1e293b; margin: 36px 0 14px; }
+h1, h2.chapter-title { font-size: 30px; font-weight: 700; color: #0f172a; border-bottom: 3px solid var(--primary); padding-bottom: 12px; margin: 48px 0 20px; }
+h1:first-child, h2.chapter-title:first-child { margin-top: 0; }
+h2:not(.chapter-title) { font-size: 22px; font-weight: 700; color: #1e293b; margin: 36px 0 14px; }
 h3 { font-size: 18px; font-weight: 600; color: var(--primary-dark); margin: 28px 0 10px; }
 h4 { font-size: 15px; font-weight: 600; color: #374151; margin: 20px 0 8px; }
 p { margin-bottom: 14px; }
@@ -319,11 +329,11 @@ kbd {
 </div>
 
 <!-- MAIN CONTENT -->
-<main>
+<main id="main-content">
 
 <!-- TABLE OF CONTENTS -->
 <section id="toc">
-<h1>विषय-सूची</h1>
+<h2 class="chapter-title">विषय-सूची</h2>
 <div class="toc-grid">
   <div class="toc-item"><a href="#ch01"><span class="toc-ch">अ. १</span><span class="toc-title">परिचय</span></a></div>
   <div class="toc-item"><a href="#ch02"><span class="toc-ch">अ. २</span><span class="toc-title">संस्थापन</span></a></div>
@@ -364,7 +374,7 @@ kbd {
 <!-- CHAPTER 1 -->
 <section id="ch01">
 <div class="chapter-badge">अध्याय १</div>
-<h1>BIPRO PharmaOne को परिचय</h1>
+<h2 class="chapter-title">BIPRO PharmaOne को परिचय</h2>
 
 <h2>BIPRO PharmaOne के हो?</h2>
 <p>BIPRO PharmaOne एउटा सम्पूर्ण फार्मेसी व्यवस्थापन प्रणाली (ERP) हो जुन नेपालका खुद्रा फार्मेसीहरूका लागि विशेष रूपमा बनाइएको छ। यसले बिक्री, खरिद, स्टक, वित्त, लेखा, र नेपाल सरकारको कर प्रणाली (भ्याट र CBMS) सबैलाई एकै ठाउँमा व्यवस्थापन गर्छ।</p>
@@ -394,7 +404,7 @@ kbd {
 <!-- CHAPTER 2 -->
 <section id="ch02">
 <div class="chapter-badge">अध्याय २</div>
-<h1>संस्थापन र पहिलो सुरुवात</h1>
+<h2 class="chapter-title">संस्थापन र पहिलो सुरुवात</h2>
 
 <h2>Installer चलाउने</h2>
 <div class="steps">
@@ -422,7 +432,7 @@ kbd {
 <!-- CHAPTER 3 -->
 <section id="ch03">
 <div class="chapter-badge">अध्याय ३</div>
-<h1>लगइन, लाइसेन्स र डेटाबेस जडान</h1>
+<h2 class="chapter-title">लगइन, लाइसेन्स र डेटाबेस जडान</h2>
 
 <h2>Application खोल्दा</h2>
 <p>BIPRO PharmaOne खुल्दा स्वतः डेटाबेससँग जडान हुन्छ। तलको Status Bar मा:</p>
@@ -473,7 +483,7 @@ kbd {
 <!-- CHAPTER 4 -->
 <section id="ch04">
 <div class="chapter-badge">अध्याय ४</div>
-<h1>ड्यासबोर्ड (Dashboard)</h1>
+<h2 class="chapter-title">ड्यासबोर्ड (Dashboard)</h2>
 
 <p class="nav-path">Dashboard (माथिल्लो मेनुको पहिलो बटन)</p>
 
@@ -506,7 +516,7 @@ kbd {
 <!-- CHAPTER 5 -->
 <section id="ch05">
 <div class="chapter-badge">अध्याय ५</div>
-<h1>व्यापार प्रोफाइल र आर्थिक वर्ष</h1>
+<h2 class="chapter-title">व्यापार प्रोफाइल र आर्थिक वर्ष</h2>
 
 <h2>Business Profile</h2>
 <p class="nav-path">Settings → Business Profile</p>
@@ -541,7 +551,7 @@ kbd {
 <!-- CHAPTER 6 -->
 <section id="ch06">
 <div class="chapter-badge">अध्याय ६</div>
-<h1>उत्पादन (मेडिसिन) मास्टर</h1>
+<h2 class="chapter-title">उत्पादन (मेडिसिन) मास्टर</h2>
 
 <p class="nav-path">Masters → Product Master</p>
 
@@ -575,7 +585,7 @@ kbd {
 <!-- CHAPTER 7 -->
 <section id="ch07">
 <div class="chapter-badge">अध्याय ७</div>
-<h1>आपूर्तिकर्ता (Supplier) व्यवस्थापन</h1>
+<h2 class="chapter-title">आपूर्तिकर्ता (Supplier) व्यवस्थापन</h2>
 
 <p class="nav-path">Masters → Supplier Master</p>
 
@@ -603,7 +613,7 @@ kbd {
 <!-- CHAPTER 8 -->
 <section id="ch08">
 <div class="chapter-badge">अध्याय ८</div>
-<h1>ग्राहक (Customer) व्यवस्थापन</h1>
+<h2 class="chapter-title">ग्राहक (Customer) व्यवस्थापन</h2>
 
 <p class="nav-path">Masters → Customer Master</p>
 
@@ -623,7 +633,7 @@ kbd {
 <!-- CHAPTER 9 -->
 <section id="ch09">
 <div class="chapter-badge">अध्याय ९</div>
-<h1>खरिद प्रविष्टि (Purchase Entry)</h1>
+<h2 class="chapter-title">खरिद प्रविष्टि (Purchase Entry)</h2>
 
 <p class="nav-path">Purchase → Cash Purchase &nbsp;वा&nbsp; Purchase → Credit Purchase</p>
 <p>Shortcut: <kbd>F7</kbd> (Cash Purchase)</p>
@@ -682,7 +692,7 @@ kbd {
 <!-- CHAPTER 10 -->
 <section id="ch10">
 <div class="chapter-badge">अध्याय १०</div>
-<h1>खरिद फिर्ता (Purchase Returns)</h1>
+<h2 class="chapter-title">खरिद फिर्ता (Purchase Returns)</h2>
 
 <p class="nav-path">Purchase → Purchase Returns</p>
 
@@ -703,7 +713,7 @@ kbd {
 <!-- CHAPTER 11 -->
 <section id="ch11">
 <div class="chapter-badge">अध्याय ११</div>
-<h1>ब्याच र म्याद व्यवस्थापन</h1>
+<h2 class="chapter-title">ब्याच र म्याद व्यवस्थापन</h2>
 
 <p class="nav-path">Inventory → Stock &amp; Expiry Control</p>
 
@@ -726,7 +736,7 @@ kbd {
 <!-- CHAPTER 12 -->
 <section id="ch12">
 <div class="chapter-badge">अध्याय १२</div>
-<h1>स्टक समायोजन (Stock Adjustments)</h1>
+<h2 class="chapter-title">स्टक समायोजन (Stock Adjustments)</h2>
 
 <p class="nav-path">Inventory → Stock Adjustments</p>
 
@@ -751,7 +761,7 @@ kbd {
 <!-- CHAPTER 13 -->
 <section id="ch13">
 <div class="chapter-badge">अध्याय १३</div>
-<h1>भौतिक स्टक गणना (Physical Counts)</h1>
+<h2 class="chapter-title">भौतिक स्टक गणना (Physical Counts)</h2>
 
 <p class="nav-path">Inventory → Physical Counts</p>
 
@@ -767,7 +777,7 @@ kbd {
 <!-- CHAPTER 14 -->
 <section id="ch14">
 <div class="chapter-badge">अध्याय १४</div>
-<h1>नगद बिक्री (Cash Sale)</h1>
+<h2 class="chapter-title">नगद बिक्री (Cash Sale)</h2>
 
 <p class="nav-path">Sales → Cash Sale &nbsp;&nbsp; Shortcut: <kbd>F2</kbd></p>
 
@@ -795,7 +805,7 @@ kbd {
 <!-- CHAPTER 15 -->
 <section id="ch15">
 <div class="chapter-badge">अध्याय १५</div>
-<h1>उधारो बिक्री (Credit Sale)</h1>
+<h2 class="chapter-title">उधारो बिक्री (Credit Sale)</h2>
 
 <p class="nav-path">Sales → Credit Sale &nbsp;&nbsp; Shortcut: <kbd>F3</kbd></p>
 
@@ -820,7 +830,7 @@ kbd {
 <!-- CHAPTER 16 -->
 <section id="ch16">
 <div class="chapter-badge">अध्याय १६</div>
-<h1>बिक्री फिर्ता र रद्द बिल</h1>
+<h2 class="chapter-title">बिक्री फिर्ता र रद्द बिल</h2>
 
 <p class="nav-path">Sales → Sales Returns</p>
 
@@ -846,7 +856,7 @@ kbd {
 <!-- CHAPTER 17 -->
 <section id="ch17">
 <div class="chapter-badge">अध्याय १७</div>
-<h1>ग्राहक भुक्तान प्रविष्टि (Customer Receipt)</h1>
+<h2 class="chapter-title">ग्राहक भुक्तान प्रविष्टि (Customer Receipt)</h2>
 
 <p class="nav-path">Finance → Customer Receipt Entry &nbsp;&nbsp; Shortcut: <kbd>F4</kbd></p>
 
@@ -869,7 +879,7 @@ kbd {
 <!-- CHAPTER 18 -->
 <section id="ch18">
 <div class="chapter-badge">अध्याय १८</div>
-<h1>आपूर्तिकर्ता भुक्तानी (Supplier Payment)</h1>
+<h2 class="chapter-title">आपूर्तिकर्ता भुक्तानी (Supplier Payment)</h2>
 
 <p class="nav-path">Finance → Supplier Payment Entry</p>
 
@@ -894,7 +904,7 @@ kbd {
 <!-- CHAPTER 19 -->
 <section id="ch19">
 <div class="chapter-badge">अध्याय १९</div>
-<h1>खर्च र अन्य आय</h1>
+<h2 class="chapter-title">खर्च र अन्य आय</h2>
 
 <h2>खर्च प्रविष्टि (Expense)</h2>
 <p class="nav-path">Finance → Expense</p>
@@ -915,7 +925,7 @@ kbd {
 <!-- CHAPTER 20 -->
 <section id="ch20">
 <div class="chapter-badge">अध्याय २०</div>
-<h1>नगद / बैंक स्थानान्तरण</h1>
+<h2 class="chapter-title">नगद / बैंक स्थानान्तरण</h2>
 
 <p class="nav-path">Finance → Cash / Bank Transfer</p>
 
@@ -931,7 +941,7 @@ kbd {
 <!-- CHAPTER 21 -->
 <section id="ch21">
 <div class="chapter-badge">अध्याय २१</div>
-<h1>खाता, Journal र General Ledger</h1>
+<h2 class="chapter-title">खाता, Journal र General Ledger</h2>
 
 <h2>Chart of Accounts</h2>
 <p class="nav-path">Accounts → Chart of Accounts</p>
@@ -953,7 +963,7 @@ kbd {
 <!-- CHAPTER 22 -->
 <section id="ch22">
 <div class="chapter-badge">अध्याय २२</div>
-<h1>ट्रायल ब्यालेन्स (Trial Balance)</h1>
+<h2 class="chapter-title">ट्रायल ब्यालेन्स (Trial Balance)</h2>
 
 <p class="nav-path">Accounts → Trial Balance</p>
 
@@ -970,7 +980,7 @@ kbd {
 <!-- CHAPTER 23 -->
 <section id="ch23">
 <div class="chapter-badge">अध्याय २३</div>
-<h1>नाफा-नोक्सान विवरण (Profit &amp; Loss)</h1>
+<h2 class="chapter-title">नाफा-नोक्सान विवरण (Profit &amp; Loss)</h2>
 
 <p class="nav-path">Accounts → Profit &amp; Loss</p>
 
@@ -989,7 +999,7 @@ kbd {
 <!-- CHAPTER 24 -->
 <section id="ch24">
 <div class="chapter-badge">अध्याय २४</div>
-<h1>ब्यालेन्स सिट (Balance Sheet)</h1>
+<h2 class="chapter-title">ब्यालेन्स सिट (Balance Sheet)</h2>
 
 <p class="nav-path">Accounts → Balance Sheet</p>
 
@@ -1005,7 +1015,7 @@ kbd {
 <!-- CHAPTER 25 -->
 <section id="ch25">
 <div class="chapter-badge">अध्याय २५</div>
-<h1>सम्पूर्ण रिपोर्ट गाइड</h1>
+<h2 class="chapter-title">सम्पूर्ण रिपोर्ट गाइड</h2>
 
 <p class="nav-path">Reports मेनु</p>
 
@@ -1086,7 +1096,7 @@ kbd {
 <!-- CHAPTER 26 -->
 <section id="ch26">
 <div class="chapter-badge">अध्याय २६</div>
-<h1>प्रिन्टर सेटिङ र Invoice प्रिन्टिङ</h1>
+<h2 class="chapter-title">प्रिन्टर सेटिङ र Invoice प्रिन्टिङ</h2>
 
 <p class="nav-path">Settings → Printer Settings</p>
 
@@ -1105,7 +1115,7 @@ kbd {
 <!-- CHAPTER 27 -->
 <section id="ch27">
 <div class="chapter-badge">अध्याय २७</div>
-<h1>डेटाबेस ब्याकअप र डेटा सुरक्षा</h1>
+<h2 class="chapter-title">डेटाबेस ब्याकअप र डेटा सुरक्षा</h2>
 
 <p class="nav-path">Settings → Database Backup</p>
 
@@ -1135,7 +1145,7 @@ kbd {
 <!-- CHAPTER 28 -->
 <section id="ch28">
 <div class="chapter-badge">अध्याय २८</div>
-<h1>नेपाल भ्याट र CBMS</h1>
+<h2 class="chapter-title">नेपाल भ्याट र CBMS</h2>
 
 <h2>भ्याट (VAT) भनेको के हो?</h2>
 <p>नेपालमा औषधि र सम्बन्धित वस्तुहरूमा 13% मूल्य अभिवृद्धि कर (VAT) लाग्छ। BIPRO PharmaOne ले VAT Applicable उत्पादनहरूमा स्वतः VAT गणना गर्छ।</p>
@@ -1158,7 +1168,7 @@ kbd {
 <!-- CHAPTER 29 -->
 <section id="ch29">
 <div class="chapter-badge">अध्याय २९</div>
-<h1>सामान्य समस्या र समाधान</h1>
+<h2 class="chapter-title">सामान्य समस्या र समाधान</h2>
 
 <table class="field-table">
   <tr><th>समस्या</th><th>सम्भावित कारण र समाधान</th></tr>
@@ -1205,7 +1215,7 @@ kbd {
 <!-- CHAPTER 30 -->
 <section id="ch30">
 <div class="chapter-badge">अध्याय ३०</div>
-<h1>दैनिक, साप्ताहिक र मासिक जाँचसूची</h1>
+<h2 class="chapter-title">दैनिक, साप्ताहिक र मासिक जाँचसूची</h2>
 
 <h2>दैनिक जाँचसूची (हरेक दिन गर्ने)</h2>
 <ul class="checklist">
@@ -1252,7 +1262,7 @@ kbd {
 <!-- CHAPTER 31 -->
 <section id="ch31">
 <div class="chapter-badge">अध्याय ३१</div>
-<h1>MediPro बाट वैकल्पिक डेटा माइग्रेसन (v1.0.16)</h1>
+<h2 class="chapter-title">MediPro बाट वैकल्पिक डेटा माइग्रेसन (v1.0.16)</h2>
 <p class="nav-path">Settings → Import from MediPro</p>
 <p>नियमित फार्मेसी प्रयोगका लागि MediPro वा SQL Server आवश्यक पर्दैन। यदि तपाईं पुरानो MediPro प्रणालीबाट ओपनिङ स्टक र लेखा ब्यालेन्स सार्न चाहनुहुन्छ भने यो वैकल्पिक सुविधा प्रयोग गर्न सक्नुहुन्छ:</p>
 <div class="steps">

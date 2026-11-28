@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://www.bimalpharmacy.com.np/" />
+  <link rel="icon" type="image/png" href="logo.png">
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3898364439256735"
@@ -11,12 +12,12 @@
 
   <!-- SEO Meta Tags -->
   <title>बिमल फार्मेसी | Bimal Pharmacy - Trusted Medical Store in Bharatpur, Chitwan</title>
-  <meta name="description" content="बिमल फार्मेसी (DDA दर्ता नं: १७२२३/२०६३): भरतपुर-७, चितवनमा अवस्थित भरपर्दो औषधि पसल। क्यान्सर विरुद्धका औषधी, न्युट्रास्युटिकल्स, बिरामी स्वास्थ्य शिक्षा र परामर्श सेवा।">
-  <meta name="keywords" content="Pharmacy in Bharatpur, Cancer Medicine Nepal, Bimal Pharmacy, Online Medicine Delivery Chitwan, Bimal Lamichhane, Health Care Nepal, Medicine Guide Nepal">
+  <meta name="description" content="बिमल फार्मेसी (DDA दर्ता नं: १७२२३/२०६३): भरतपुर-७, चितवनमा अवस्थित भरपर्दो औषधि पसल। क्यान्सर विरुद्धका औषधी, Cold Chain, बिरामी स्वास्थ्य शिक्षा, २,७०,०००+ औषधी खोज र BIPRO PharmaOne।">
+  <meta name="keywords" content="Pharmacy in Bharatpur, Cancer Medicine Nepal, Bimal Pharmacy, Medicine Search Nepal, Bimal Lamichhane, Health Care Nepal, BIPRO PharmaOne">
 
   <!-- Open Graph / Social Media -->
   <meta property="og:title" content="बिमल फार्मेसी | Trusted Medical Store in Bharatpur, Chitwan">
-  <meta property="og:description" content="क्यान्सर औषधी, न्युट्रास्युटिकल्स, औषधी सुरक्षा र स्वास्थ्य परामर्शका लागि भरपर्दो फार्मेसी। भरतपुर-७, चितवन।">
+  <meta property="og:description" content="क्यान्सर औषधी, Cold Chain सुविधा, २,७०,०००+ औषधी खोज र स्वास्थ्य परामर्शका लागि भरतपुर-७, चितवनको भरपर्दो फार्मेसी।">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.bimalpharmacy.com.np/">
   <meta property="og:image" content="https://www.bimalpharmacy.com.np/photo1.jpg">
@@ -75,220 +76,211 @@
 </head>
 <body>
 
-  <!-- ========== HEADER / NAVIGATION ========== -->
+  <!-- 1. PROFESSIONAL HEADER & NAVIGATION -->
   <site-header></site-header>
 
-  <!-- ========== NEWS TICKER ========== -->
   <div class="news-ticker" role="alert" aria-live="polite">
     <div class="ticker-content">
-      <i class="fas fa-info-circle"></i>
-      सूचना: बिमल फार्मेसीमा रहेको आफ्नो बाँकी बक्यौता रकम समयमै भुक्तानी गरी सहयोग गरिदिनुहोला। थप जानकारीका लागि
-      <a href="notice.html">'सूचना' पेज</a> हेर्नुहोस्।
+      <i class="fas fa-info-circle" aria-hidden="true"></i>
+      सूचना: औषधी अर्डरका लागि Bimal Pharmacy Android App प्रयोग गर्नुहोस्। आकस्मिक वा सामान्य सोधपुछका लागि <a href="contact.html">सम्पर्क</a> र <a href="notice.html">सूचना</a> हेर्नुहोस्।
     </div>
   </div>
 
-  <!-- ========== MAIN CONTENT ========== -->
-  <main>
+  <main id="main-content">
 
-    <!-- ---------- HERO SECTION ---------- -->
-    <section class="hero">
-      <h1>तपाईंको स्वास्थ्य, हाम्रो प्राथमिकता</h1>
+    <!-- 2. HEALTHCARE HERO WITH PROMINENT MEDICINE SEARCH + 3. SEARCH RESULTS -->
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="home-badge"><i class="fas fa-shield-alt" aria-hidden="true"></i> DDA दर्ता नं: १७२२३/२०६३ · भरतपुर-७, चितवन</span>
+      <h1 id="hero-title">औषधी खोज तथा भरपर्दो फार्मेसी सेवा</h1>
       <p class="hero-subtitle">
-        विगत <strong>२० वर्ष</strong> देखि बिरामीहरूको सेवामा समर्पित। हामी क्यान्सरका औषधी, जीवनरक्षक इन्जेक्सन र गुणस्तरीय न्युट्रास्युटिकल्सका लागि <strong>विश्वसनीय नाम</strong> हौं।
+        क्यान्सर विरुद्धका जीवनरक्षक औषधी, २°C–८°C Cold Chain भण्डारण, तथा २,७०,०००+ औषधीको जानकारी एकै स्थानमा।
       </p>
 
-      <!-- Medicine Search -->
       <div class="search-wrapper">
         <div class="search-box">
-          <i class="fas fa-search search-icon"></i>
+          <i class="fas fa-search search-icon" aria-hidden="true"></i>
           <input
             type="text"
             id="medicineSearch"
-            placeholder="औषधीको नाम लेख्नुहोस् (उदा: Paracetamol, Pantoprazole, Amoxicillin)..."
-            aria-label="Search medicines"
+            placeholder="औषधीको Brand, Generic, Strength वा Manufacturer खोज्नुहोस् (उदा: Paracetamol 500mg)..."
+            aria-label="Search 270,000+ medicines by brand, generic, strength, manufacturer, or dosage form"
             aria-controls="searchResults"
             autocomplete="off"
           >
         </div>
+        <div class="search-hints" aria-label="Search examples">
+          <span class="search-hint-pill">Brand: Niko</span>
+          <span class="search-hint-pill">Generic: Paracetamol</span>
+          <span class="search-hint-pill">Strength: 500mg</span>
+          <span class="search-hint-pill">Form: Tablet / Suspension</span>
+        </div>
+        <!-- 3. MEDICINE SEARCH RESULTS -->
         <div id="searchResults" class="search-results" role="list" aria-label="Search results" aria-live="polite" aria-atomic="false" aria-busy="false"></div>
-      </div>
-
-      <!-- CTA Button -->
-      <a href="order.html" class="btn-main">
-        <i class="fab fa-google-play"></i> Android App बाट अर्डर गर्नुहोस्
-      </a>
-    </section>
-
-    <!-- ---------- FEATURES SECTION ---------- -->
-    <section class="container">
-      <h2>मुख्य फार्मेसी सुविधाहरू</h2>
-      <div class="features-grid">
-
-        <article class="feature-card card-green-top">
-          <div class="feature-icon">
-            <i class="fas fa-certificate icon-green"></i>
-          </div>
-          <h3>आधिकारिक सेवा</h3>
-          <p>औषधि व्यवस्था विभाग (DDA) मा दर्ता भएको र अनुभवी फर्मासिस्टद्वारा सञ्चालित आधिकारिक फार्मेसी।</p>
-        </article>
-
-        <article class="feature-card card-amber-top">
-          <div class="feature-icon">
-            <i class="fas fa-box-open icon-amber"></i>
-          </div>
-          <h3>होम डेलिभरी</h3>
-          <p>भरतपुर क्षेत्रभित्र र नेपालका प्रमुख शहरहरूमा सुरक्षित डेलिभरीको व्यवस्था उपलब्ध छ।</p>
-        </article>
-
-        <article class="feature-card card-red-top">
-          <div class="feature-icon">
-            <i class="fas fa-snowflake icon-red"></i>
-          </div>
-          <h3>Cold Chain सुविधा</h3>
-          <p>क्यान्सरका इन्जेक्सनहरूका लागि २°C देखि ८°C सम्मको तापक्रममा सुरक्षित भण्डारण।</p>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- ---------- PATIENT EDUCATION & GUIDES SECTION ---------- -->
-    <section class="container article-content" style="margin-top: var(--space-xl);">
-      <div class="category-title category-health">
-        <i class="fas fa-graduation-cap"></i> बिरामी शिक्षा तथा औषधी सुरक्षा निर्देशिका
-      </div>
-      <p style="margin-bottom: var(--space-lg); color: var(--text-muted);">बिरामी तथा हेरचाहकर्ताका लागि औषधीको सही प्रयोग, भण्डारण र सुरक्षासम्बन्धी प्रामाणिक नेपाली निर्देशिकाहरू:</p>
-
-      <div class="topic-grid">
-        <div class="topic-card">
-          <div class="topic-card-icon"><i class="fas fa-ribbon"></i></div>
-          <h3>क्यान्सर औषधी हेरचाह</h3>
-          <p>किमोथेरापी औषधीको सुरक्षित प्रयोग, Neutropenic Fever का लक्षण र संक्रमणबाट बच्ने उपाय।</p>
-          <a href="cancer-medicine-guide.html" class="btn-topic-link">गाइड पढ्नुहोस् <i class="fas fa-arrow-right"></i></a>
-        </div>
-
-        <div class="topic-card">
-          <div class="topic-card-icon"><i class="fas fa-pills"></i></div>
-          <h3>औषधी सुरक्षा र जेनेरिक</h3>
-          <p>Generic vs Brand, Strength, Dosage Forms, औषधी अन्तरक्रिया र छुटेको मात्राका नियम।</p>
-          <a href="medicine-safety.html" class="btn-topic-link">गाइड पढ्नुहोस् <i class="fas fa-arrow-right"></i></a>
-        </div>
-
-        <div class="topic-card">
-          <div class="topic-card-icon"><i class="fas fa-shield-virus"></i></div>
-          <h3>एन्टिबायोटिक सचेतना</h3>
-          <p>भाइरल रुघाखोकीमा एन्टिबायोटिक निषेध, पूरा कोर्स सेवन र AMR सुपरबग संकट।</p>
-          <a href="antibiotics-guide.html" class="btn-topic-link">गाइड पढ्नुहोस् <i class="fas fa-arrow-right"></i></a>
-        </div>
-
-        <div class="topic-card">
-          <div class="topic-card-icon"><i class="fas fa-heartbeat"></i></div>
-          <h3>दीर्घ रोग व्यवस्थापन</h3>
-          <p>मधुमेहमा हाइपोग्लाइसेमियाको १५-१५ नियम, इन्सुलिन, उच्च रक्तचाप र दम इनहेलर।</p>
-          <a href="chronic-disease-guide.html" class="btn-topic-link">गाइड पढ्नुहोस् <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <div style="text-align: center; margin-top: var(--space-lg);">
-        <a href="medical-guide.html" class="btn-main">
-          <i class="fas fa-book-medical"></i> सम्पूर्ण स्वास्थ्य निर्देशिकाहरू हेर्नुहोस्
-        </a>
-      </div>
-    </section>
-
-    <!-- ---------- BIPRO PHARMAONE SOFTWARE HIGHLIGHT ---------- -->
-    <section class="container" style="margin-top: var(--space-xl);">
-      <div class="card card-blue" style="max-width: 900px; margin: 0 auto; text-align: center; padding: var(--space-xl);">
-        <div style="display: inline-flex; align-items: center; gap: 8px; background: var(--secondary-100); color: var(--secondary-dark); padding: 4px 14px; border-radius: var(--radius-full); font-size: var(--text-xs); font-weight: 700; margin-bottom: var(--space-sm);">
-          <i class="fab fa-windows"></i> नि:शुल्क फार्मेसी सफ्टवेयर (FREE SOFTWARE)
-        </div>
-        <h3 style="font-size: var(--text-2xl); color: var(--primary); margin-bottom: var(--space-xs);">BIPRO PharmaOne</h3>
-        <p style="max-width: 720px; margin: 0 auto var(--space-md); color: var(--text-muted); font-size: var(--text-sm); line-height: 1.7;">
-          नेपाली फार्मेसीहरूका लागि अफलाइन PostgreSQL डाटाबेसमा आधारित Windows डेस्कटप म्यानेजमेन्ट तथा एकाउन्टिङ सफ्टवेयर। बिक्री, खरिद, स्टक, नेपाली मिति (वि.सं.) र चालान बिलिङ सुविधा पूर्ण रूपमा नि:शुल्क उपलब्ध।
+        <p style="font-size: var(--text-xs); color: var(--text-muted); margin: 0.65rem auto 0; max-width: 680px;">
+          जानकारीमूलक खोज मात्र: नतिजाले हालको stock, मूल्य वा medical prescription पुष्टि गर्दैन।
         </p>
-        <a href="/bipro-pharmaone" class="btn-main" style="font-size: var(--text-sm); padding: 0.8rem 2rem;">
-          <i class="fas fa-download"></i> सफ्टवेयर विवरण तथा डाउनलोड (Free Download)
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.75rem; margin-top:1rem;">
+        <a href="order.html" class="btn-main">
+          <i class="fab fa-google-play" aria-hidden="true"></i> Android App बाट अर्डर गाइड
+        </a>
+        <a href="emergency.html" class="btn-outline">
+          <i class="fas fa-ambulance" aria-hidden="true"></i> आकस्मिक जानकारी
         </a>
       </div>
     </section>
 
-    <!-- ---------- ABOUT / DETAILED INFO ---------- -->
-    <section class="container">
-      <article class="about-content">
-        <h2>बिमल फार्मेसी: भरतपुरको एक विश्वसनीय स्वास्थ्य केन्द्र</h2>
-
-        <p>बिमल फार्मेसी <strong>भरतपुर-७, चितवन</strong> को क्यान्सर अस्पताल रोडमा अवस्थित छ। हाम्रो मुख्य उद्देश्य बिरामीहरूलाई <strong>सस्तो र सुलभ दर</strong> मा गुणस्तरीय औषधीहरू उपलब्ध गराउनु हो। हामीले विशेषगरी <strong>बी.पी. कोइराला मेमोरियल क्यान्सर अस्पताल</strong> मा उपचाररत बिरामीहरूलाई ध्यानमा राख्दै दुर्लभ र जीवनरक्षक औषधीहरूको भण्डारण गरेका छौं।</p>
-
-        <h3>न्युट्रास्युटिकल्स (Nutraceuticals) र यसको महत्व</h3>
-        <p>हामी केवल औषधी मात्र होइन, बिरामीको समग्र स्वास्थ्य सुधारका लागि आवश्यक पर्ने <strong>Nutraceuticals</strong> (मल्टिभिटामिन, प्रोटिन पाउडर र सप्लिमेन्ट) हरू पनि उपलब्ध गराउँछौं। यी उत्पादनहरूले शरीरको <strong>रोग प्रतिरोधात्मक क्षमता बढाउन</strong> र औषधीको उपचार प्रक्रियालाई थप प्रभावकारी बनाउन मद्दत गर्दछन्।</p>
-
-        <p>हाम्रो फार्मेसीमा दक्ष फर्मासिस्टहरू हुनुहुन्छ जसले तपाईंलाई औषधी सेवन गर्ने सही तरिका, यसका असरहरू र सावधानीहरूका बारेमा <strong>नि:शुल्क परामर्श</strong> दिनुहुन्छ।</p>
-
-        <!-- Quick Stats -->
-        <div class="stats-row">
-          <div class="stat-item">
-            <span class="stat-number">२०+</span>
-            <span class="stat-label">वर्षको अनुभव</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">१०,०००+</span>
-            <span class="stat-label">सन्तुष्ट बिरामी</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">२४/७</span>
-            <span class="stat-label">आकस्मिक सेवा</span>
-          </div>
-        </div>
-      </article>
+    <!-- 4. PHARMACY SERVICES -->
+    <section class="container" aria-labelledby="services-heading">
+      <div class="home-section-head">
+        <h2 id="services-heading">मुख्य फार्मेसी सेवाहरू</h2>
+        <p>बी.पी. कोइराला मेमोरियल क्यान्सर अस्पताल नजिकै अनुभवी फर्मासिस्टद्वारा सञ्चालित सेवा</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card card-green-top">
+          <div class="feature-icon"><i class="fas fa-certificate icon-green" aria-hidden="true"></i></div>
+          <h3>आधिकारिक परामर्श</h3>
+          <p>DDA दर्ता नं १७२२३/२०६३ अन्तर्गत दक्ष फर्मासिस्टबाट औषधी सेवन समय, मात्रा र सावधानी परामर्श।</p>
+        </article>
+        <article class="feature-card card-amber-top">
+          <div class="feature-icon"><i class="fas fa-file-medical icon-amber" aria-hidden="true"></i></div>
+          <h3>बीमा र प्रेस्क्रिप्सन</h3>
+          <p>स्वास्थ्य बीमा प्रक्रिया तथा सही प्रेस्क्रिप्सन कागजात तयारीसम्बन्धी स्पष्ट मार्गदर्शन (<a href="insurance.html">बीमा सुविधा</a>)।</p>
+        </article>
+        <article class="feature-card card-red-top">
+          <div class="feature-icon"><i class="fas fa-ambulance icon-red" aria-hidden="true"></i></div>
+          <h3>आकस्मिक मार्गदर्शन</h3>
+          <p>आकस्मिक औषधी आवश्यकता, साइड इफेक्ट र आपत्कालीन सम्पर्कका लागि <a href="emergency.html">आकस्मिक सेवा</a> पृष्ठ।</p>
+        </article>
+      </div>
     </section>
 
-    <section class="container article-content">
-      <article class="article-section">
-        <h2>वेबसाइट तथा औषधी खोज कसरी प्रयोग गर्ने?</h2>
-        <p>यो वेबसाइटले Bimal Pharmacy का सेवा, औषधी सुरक्षा, medical guidance, emergency information र insurance guidance एकै ठाउँमा प्रस्तुत गर्छ। Homepage को medicine search मा brand वा generic name का कम्तीमा दुई अक्षर लेखेर २ लाख ७० हजारभन्दा बढी औषधीको विवरण हेर्न सकिन्छ।</p>
-        <div class="info-box">
-          <h3>Medicine search को सीमा</h3>
-          <p>Search prebuilt static medicine catalogue मा आधारित जानकारीमूलक सुविधा हो। Result देखिनुले current stock, price, prescription suitability वा availability पुष्टि गर्दैन। Search बाट order वा contact request पठाइँदैन।</p>
-        </div>
-        <p>ग्राहक औषधी अर्डरका लागि <a href="order.html">Bimal Pharmacy Android App ordering guide</a> प्रयोग गर्नुहोस्। Prescription medicine आफूखुसी सुरु, बन्द वा परिवर्तन नगर्नुहोस्। थप औषधी प्रयोग मार्गदर्शनका लागि <a href="prescription-guide.html">प्रेस्क्रिप्सन गाइड</a> र <a href="medicine-storage.html">औषधी भण्डारण गाइड</a> हेर्नुहोस्।</p>
-      </article>
-
-      <article class="article-section">
-        <h2>फार्मेसी भेट्दा के तयारी गर्ने?</h2>
-        <ul>
-          <li>स्पष्ट prescription वा discharge paper, यदि लागू हुन्छ।</li>
-          <li>हाल प्रयोग गरिरहेका prescription, OTC, vitamin र herbal product को सूची।</li>
-          <li>औषधी वा खानाबाट भएको allergy तथा पहिलेको गम्भीर reaction।</li>
-          <li>Medicine name, strength, सेवन समय, storage वा side effect बारे सोध्नुपर्ने प्रश्न।</li>
-        </ul>
-        <p>औषधीको नाम मिल्दोजुल्दो हुन सक्छ। Label, strength र dosage form ध्यानपूर्वक जाँच्नुहोस्। बच्चा, गर्भवती/स्तनपान गर्ने व्यक्ति, ज्येष्ठ नागरिक वा chronic disease भएका बिरामीका लागि थप सावधानी आवश्यक पर्न सक्छ। विस्तृत जानकारीका लागि <a href="children-elderly-safety.html">बालबालिका तथा ज्येष्ठ नागरिक सुरक्षा गाइड</a> हेर्नुहोस्।</p>
-      </article>
-
-      <article class="article-section article-faq">
-        <h2>सामान्य प्रश्नहरू</h2>
-        <details><summary>के website बाट औषधी अर्डर गर्न मिल्छ?</summary><p>मिल्दैन। Website search information-only हो। Customer ordering Bimal Pharmacy Android App बाट हुन्छ।</p></details>
-        <details><summary>Search मा औषधी भेटिएन भने के गर्ने?</summary><p>Spelling वा generic/brand name जाँचेर पुनः खोज्नुहोस्। आफैं substitute नछान्नुहोस्; योग्य doctor वा pharmacist सँग सल्लाह लिनुहोस्।</p></details>
-        <details><summary>Search result ले stock वा price देखाउँछ?</summary><p>देखाउँदैन। Catalog result ले current inventory वा मूल्य guarantee गर्दैन।</p></details>
-        <details><summary>Website को स्वास्थ्य जानकारीले diagnosis दिन्छ?</summary><p>दिँदैन। सामग्री सामान्य शिक्षाका लागि हो र professional medical advice, diagnosis वा treatment को विकल्प होइन।</p></details>
-      </article>
+    <!-- 5. CANCER AND COLD-CHAIN MEDICINE SERVICES -->
+    <section class="container" aria-labelledby="oncology-heading">
+      <div class="home-section-head">
+        <h2 id="oncology-heading">क्यान्सर तथा Cold Chain औषधी सेवा</h2>
+        <p>विशेष तापक्रम नियन्त्रित औषधी भण्डारण र बिरामी हेरचाह मार्गदर्शन</p>
+      </div>
+      <div class="split-highlight">
+        <article class="split-panel">
+          <div>
+            <span class="home-badge"><i class="fas fa-ribbon" aria-hidden="true"></i> Oncology &amp; Nutraceuticals</span>
+            <h3>क्यान्सर र जीवनरक्षक औषधी</h3>
+            <p>किमोथेरापी, लक्षित उपचार (Targeted Therapy) तथा रोग प्रतिरोधात्मक क्षमतामा सहयोग गर्ने Nutraceuticals सम्बन्धी भरपर्दो जानकारी र उपलब्धता।</p>
+          </div>
+          <a href="cancer-medicine-guide.html" class="btn-topic-link">क्यान्सर औषधी गाइड हेर्नुहोस् <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="split-panel">
+          <div>
+            <span class="home-badge"><i class="fas fa-snowflake" aria-hidden="true"></i> 2°C – 8°C Cold Chain</span>
+            <h3>Cold Chain भण्डारण र यात्रा सुरक्षा</h3>
+            <p>इन्जेक्सन, इन्सुलिन र जैविक औषधीहरूको प्रभावकारिता जोगाउन निरन्तर २°C–८°C तापक्रम नियन्त्रण र सुरक्षित बोक्ने तरिका।</p>
+          </div>
+          <a href="cold-chain-medicine-travel-storage.html" class="btn-topic-link">Cold Chain गाइड हेर्नुहोस् <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+      </div>
     </section>
 
-    <!-- ---------- CTA BANNER ---------- -->
-    <section class="cta-banner">
+    <!-- 6. ANDROID APP ORDERING -->
+    <section class="cta-banner" aria-labelledby="app-order-heading">
       <div class="container">
-        <h2>औषधी चाहिन्छ?</h2>
-        <p>औषधी अर्डर गर्न Bimal Pharmacy Android App प्रयोग गर्नुहोस्।</p>
-        <a href="https://play.google.com/store/apps/details?id=com.bimalpharmacy.app" class="btn-android" target="_blank" rel="noopener">
-          <i class="fab fa-google-play"></i> Android App डाउनलोड गर्नुहोस्
-        </a>
+        <h2 id="app-order-heading">Android App बाट औषधी अर्डर</h2>
+        <p style="max-width:680px;margin:0 auto var(--space-lg);">वेबसाइटबाट अर्डर वा अनलाइन भुक्तानी लिइँदैन। सुरक्षित र व्यवस्थित अर्डरका लागि आधिकारिक Bimal Pharmacy Android App प्रयोग गर्नुहोस्।</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.75rem;">
+          <a href="https://play.google.com/store/apps/details?id=com.bimalpharmacy.app" class="btn-android" target="_blank" rel="noopener">
+            <i class="fab fa-google-play" aria-hidden="true"></i> Google Play बाट डाउनलोड
+          </a>
+          <a href="order.html" class="btn-outline" style="background:var(--white);">
+            अर्डर गर्ने तरिका पढ्नुहोस्
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. HEALTH KNOWLEDGE CENTER -->
+    <section class="container article-content" aria-labelledby="knowledge-heading">
+      <div class="home-section-head">
+        <h2 id="knowledge-heading">स्वास्थ्य ज्ञान केन्द्र (Health Knowledge Center)</h2>
+        <p>बिरामी तथा हेरचाहकर्ताका लागि सरल नेपाली भाषामा औषधी सुरक्षा निर्देशिकाहरू</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="topic-card-icon"><i class="fas fa-pills" aria-hidden="true"></i></div>
+          <h3>औषधी सुरक्षा र जेनेरिक</h3>
+          <p>Generic vs Brand, Strength, Dosage Forms र छुटेको मात्राको नियम।</p>
+          <a href="medicine-safety.html" class="btn-topic-link">पढ्नुहोस् <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="topic-card">
+          <div class="topic-card-icon"><i class="fas fa-shield-virus" aria-hidden="true"></i></div>
+          <h3>एन्टिबायोटिक सचेतना</h3>
+          <p>एन्टिबायोटिकको सही प्रयोग, पूरा कोर्स र प्रतिरोध (AMR) बाट बचाव।</p>
+          <a href="antibiotics-guide.html" class="btn-topic-link">पढ्नुहोस् <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="topic-card">
+          <div class="topic-card-icon"><i class="fas fa-heartbeat" aria-hidden="true"></i></div>
+          <h3>दीर्घ रोग व्यवस्थापन</h3>
+          <p>मधुमेह, इन्सुलिन, उच्च रक्तचाप र थाइरोइड औषधीको समय र सावधानी।</p>
+          <a href="chronic-disease-guide.html" class="btn-topic-link">पढ्नुहोस् <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="topic-card">
+          <div class="topic-card-icon"><i class="fas fa-book-medical" aria-hidden="true"></i></div>
+          <h3>सम्पूर्ण गाइड सूची</h3>
+          <p>सबै औषधी सुरक्षा, भण्डारण, म्याद र बालबालिका/ज्येष्ठ नागरिक निर्देशिका।</p>
+          <a href="medical-guide.html" class="btn-topic-link">सबै हेर्नुहोस् <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. BIPRO PHARMAONE SOFTWARE SHOWCASE -->
+    <section class="container" aria-labelledby="bipro-heading">
+      <div class="card card-blue" style="max-width: 920px; margin: 0 auto; text-align: center; padding: var(--space-xl);">
+        <div class="home-badge" style="background: var(--secondary-100); color: var(--secondary-dark);">
+          <i class="fab fa-windows" aria-hidden="true"></i> v1.0.16 — Official Stable Production Release
+        </div>
+        <h2 id="bipro-heading" style="font-size: var(--text-2xl); color: var(--primary-dark); margin-bottom: var(--space-xs);">BIPRO PharmaOne — फार्मेसी ERP सफ्टवेयर</h2>
+        <p style="max-width: 740px; margin: 0 auto var(--space-md); color: var(--text-muted); font-size: var(--text-sm); line-height: 1.7;">
+          Windows 10/11 (64-bit) का लागि self-contained (.NET 10 र PostgreSQL 17.11-5 सहित) अफलाइन फार्मेसी ERP। छुट्टै .NET Runtime वा SDK आवश्यक पर्दैन; ३०-दिनको निःशुल्क परीक्षणसहित बिक्री, खरिद, FEFO स्टक, दोहोरो लेखा र A4/Thermal चालान प्रिन्टिङ सुविधा।
+        </p>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.75rem;">
+          <a href="/bipro-pharmaone" class="btn-main">
+            <i class="fas fa-download" aria-hidden="true"></i> विवरण र डाउनलोड (v1.0.16)
+          </a>
+          <a href="bipro-pharmaone-user-manual-ne.html" class="btn-outline">
+            <i class="fas fa-book" aria-hidden="true"></i> नेपाली प्रयोगकर्ता मार्गदर्शिका
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. BUSINESS INFORMATION & CONTACT -->
+    <section class="container article-content" aria-labelledby="contact-heading">
+      <div class="article-section">
+        <h2 id="contact-heading">फार्मेसी विवरण र सम्पर्क</h2>
+        <p>बिमल फार्मेसी <strong>क्यान्सर अस्पताल रोड, भरतपुर-७, चितवन</strong> मा अवस्थित छ।</p>
+        <div class="contact-strip">
+          <div class="contact-item">
+            <strong>ठेगाना</strong>
+            Cancer Hospital Road, Bharatpur-7, Chitwan (DDA दर्ता नं: १७२२३/२०६३)
+          </div>
+          <div class="contact-item">
+            <strong>ल्यान्डलाइन फोन</strong>
+            <a href="tel:+97756593288">०५६-५९३२८८ (056-593288)</a>
+          </div>
+          <div class="contact-item">
+            <strong>इमेल</strong>
+            <a href="mailto:admin@bimalpharmacy.com.np">admin@bimalpharmacy.com.np</a>
+          </div>
+        </div>
       </div>
     </section>
 
   </main>
 
-  <!-- ========== FOOTER ========== -->
+  <!-- 10. PROFESSIONAL FOOTER -->
   <site-footer></site-footer>
 
-  <!-- ========== SCRIPTS ========== -->
+  <!-- Scripts -->
   <script src="script.js" defer></script>
 </body>
 </html>
