@@ -78,12 +78,19 @@
     .faq-item:last-child { border-bottom: none; }
     .faq-q { font-weight: 700; color: #064e3b; margin: 0 0 .35rem; }
     .faq-a { margin: 0; color: #374151; font-size: .94rem; line-height: 1.58; }
+    .arch-flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: .55rem; margin: 1rem 0 1.25rem; }
+    .arch-step { flex: 1 1 170px; background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 10px; padding: .85rem .95rem; text-align: center; }
+    .arch-step-label { display: block; font-size: .74rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #047857; margin-bottom: .25rem; }
+    .arch-step-title { display: block; font-weight: 700; font-size: .95rem; color: #064e3b; line-height: 1.35; }
+    .arch-arrow { display: flex; align-items: center; justify-content: center; font-weight: 800; color: #047857; font-size: 1.2rem; padding: 0 .15rem; }
     @media (max-width: 640px) {
       .pharma-hero { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.5rem 1.15rem; }
       .pharma-hero h1 { font-size: 1.55rem; }
       .pharma-hero-logo { width: 88px; height: 60px; }
       .dl-btn-secondary { margin-left: 0; margin-top: .55rem; }
       .bipro-table th { width: 40%; }
+      .arch-flow { flex-direction: column; }
+      .arch-arrow { transform: rotate(90deg); padding: .1rem 0; }
     }
     @media print { site-header, site-footer { display: none; } }
   </style>
@@ -178,6 +185,47 @@
       <div class="feature-card">
         <h3>Offline Licensing</h3>
         <p>30-day free trial followed by RSA-2048 device-bound offline license via email activation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3B. ARCHITECTURE & PACKAGING -->
+  <section class="article-section">
+    <h2>How BIPRO PharmaOne Is Packaged (Architecture)</h2>
+    <p>Every installation and upgrade uses one unified installer (<code>BIPRO_PharmaOne_Setup.exe</code>) built for 64-bit Windows:</p>
+    <div class="arch-flow" aria-label="BIPRO PharmaOne Architecture Flow">
+      <div class="arch-step">
+        <span class="arch-step-label">1. Package</span>
+        <span class="arch-step-title">Single Setup EXE</span>
+      </div>
+      <div class="arch-arrow" aria-hidden="true">→</div>
+      <div class="arch-step">
+        <span class="arch-step-label">2. Application</span>
+        <span class="arch-step-title">Self-contained Windows x64 Desktop Application</span>
+      </div>
+      <div class="arch-arrow" aria-hidden="true">→</div>
+      <div class="arch-step">
+        <span class="arch-step-label">3. Data Engine</span>
+        <span class="arch-step-title">PostgreSQL 17 Database Engine</span>
+      </div>
+      <div class="arch-arrow" aria-hidden="true">→</div>
+      <div class="arch-step">
+        <span class="arch-step-label">4. Lifecycle</span>
+        <span class="arch-step-title">Automatic Installation and Upgrade Management</span>
+      </div>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>No Separate .NET Runtime Needed</h3>
+        <p>The .NET 10 Desktop Runtime is already embedded inside the application (self-contained <code>win-x64</code>). You never need to download or install .NET Runtime or SDK separately.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Automatic PostgreSQL 17 Setup</h3>
+        <p>Setup checks if PostgreSQL 17 is already present. On a new PC, it silently installs and configures PostgreSQL 17.11-5; on an existing setup, it preserves your database.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Local Offline Storage &amp; Recovery</h3>
+        <p>All pharmacy records stay locally on your PC for fast offline daily work. Upgrades automatically back up your data, preserve licenses/settings, and recover legacy configuration metadata.</p>
       </div>
     </div>
   </section>
