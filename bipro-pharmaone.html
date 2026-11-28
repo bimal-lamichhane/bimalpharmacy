@@ -24,8 +24,8 @@
     "softwareVersion": "1.0.16",
     "operatingSystem": "Windows 10, Windows 11 (64-bit)",
     "applicationCategory": "BusinessApplication",
-    "downloadUrl": "https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16/BIPRO_PharmaOne_Bundled_v1.0.16.exe",
-    "fileSize": "445924941",
+    "downloadUrl": "https://github.com/bimal-lamichhane/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16-r2/BIPRO_PharmaOne_Setup.exe",
+    "fileSize": "445950833",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -101,8 +101,8 @@
       <h1>BIPRO PharmaOne</h1>
       <p>Single-PC, offline pharmacy ERP for Windows — cash &amp; credit sales, FEFO batch inventory, double-entry accounting, controlled drug register, A4/80mm/58mm CHALLAN printing, and optional MediPro <code>.trn</code> opening-balance migration. Includes a <strong>30-day free trial</strong>.</p>
       <div>
-        <a class="dl-btn" href="https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16/BIPRO_PharmaOne_Bundled_v1.0.16.exe" rel="noopener">
-          Download v1.0.16 (425.27 MiB)
+        <a class="dl-btn" href="https://github.com/bimal-lamichhane/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16-r2/BIPRO_PharmaOne_Setup.exe" rel="noopener">
+          Download v1.0.16 (425.29 MiB)
         </a>
         <a class="dl-btn-secondary" href="bipro-pharmaone-user-manual-ne.html" target="_blank" rel="noopener">
           Nepali User Manual
@@ -189,7 +189,7 @@
       <div class="start-card">
         <h3>Option A: Regular Pharmacy (New Setup)</h3>
         <ol class="step-list">
-          <li>Install <code>BIPRO_PharmaOne_Bundled_v1.0.16.exe</code> and complete the First-Run Setup Wizard.</li>
+          <li>Install <code>BIPRO_PharmaOne_Setup.exe</code> and complete the First-Run Setup Wizard.</li>
           <li>Add medicines, suppliers, customers, and opening stock/balances inside BIPRO.</li>
           <li>Begin daily billing, purchases, inventory, and accounting immediately.</li>
         </ol>
@@ -226,16 +226,16 @@
   <!-- 6. DOWNLOAD & SHA-256 VERIFICATION -->
   <section class="article-section">
     <h2>Download &amp; SHA-256 Verification</h2>
-    <p>Download the unified Windows x64 installer (<a href="https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/tag/v1.0.16" rel="noopener">GitHub Release v1.0.16</a>):</p>
+    <p>Download the unified Windows x64 installer (<a href="https://github.com/bimal-lamichhane/BIPRO_PHARMAONE_RELEASES/releases/tag/v1.0.16-r2" rel="noopener">GitHub Release v1.0.16-r2</a>):</p>
     <p>
-      <a class="dl-btn" style="background:#047857;color:#fff;" href="https://github.com/juction4love/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16/BIPRO_PharmaOne_Bundled_v1.0.16.exe" rel="noopener">
-        Download BIPRO_PharmaOne_Bundled_v1.0.16.exe
+      <a class="dl-btn" style="background:#047857;color:#fff;" href="https://github.com/bimal-lamichhane/BIPRO_PHARMAONE_RELEASES/releases/download/v1.0.16-r2/BIPRO_PharmaOne_Setup.exe" rel="noopener">
+        Download BIPRO_PharmaOne_Setup.exe
       </a>
     </p>
-    <p style="font-size:.9rem;color:#475569;">Version: <strong>v1.0.16</strong> &nbsp;|&nbsp; Size: <strong>425.27 MiB (445,924,941 bytes)</strong> &nbsp;|&nbsp; PostgreSQL 17.11-5 + .NET 10 bundled</p>
-    <div class="checksum-box">Get-FileHash BIPRO_PharmaOne_Bundled_v1.0.16.exe -Algorithm SHA256</div>
+    <p style="font-size:.9rem;color:#475569;">Version: <strong>v1.0.16 (v1.0.16-r2)</strong> &nbsp;|&nbsp; Size: <strong>425.29 MiB (445,950,833 bytes)</strong> &nbsp;|&nbsp; PostgreSQL 17.11-5 + .NET 10 bundled</p>
+    <div class="checksum-box">Get-FileHash BIPRO_PharmaOne_Setup.exe -Algorithm SHA256</div>
     <p>Expected SHA-256:</p>
-    <div class="checksum-box" id="sha256-box">f653e81e69105ddc44df958fca29f83d082753de3072db8b4bcf80dbdae88da4</div>
+    <div class="checksum-box" id="sha256-box">e6d4a4156ac3af7e34c862e8ecb63aac73d9af5c176ef77d6c507900ea786b67</div>
     <p><a href="SHA256SUMS.txt">Historical &amp; current checksum list (SHA256SUMS.txt)</a></p>
   </section>
 
@@ -243,7 +243,7 @@
   <section class="article-section">
     <h2>Installation &amp; Upgrade</h2>
     <ol class="step-list">
-      <li>Download <code>BIPRO_PharmaOne_Bundled_v1.0.16.exe</code> and verify its SHA-256 checksum.</li>
+      <li>Download <code>BIPRO_PharmaOne_Setup.exe</code> and verify its SHA-256 checksum.</li>
       <li>Right-click the installer and select <strong>Run as administrator</strong> (required to configure the PostgreSQL 17 Windows service).</li>
       <li>On a fresh install, launch BIPRO PharmaOne and complete the <strong>First-Run Setup Wizard</strong> (pharmacy profile, BIPRO administrator login, fiscal year, starting CHALLAN number).</li>
       <li>On an <strong>upgrade</strong> from an earlier version, run the new installer in place — existing PostgreSQL databases, users, licenses, and settings are preserved, and a verified pre-upgrade backup is created before schema migrations (<code>0001</code>–<code>0075</code>). Upgrades may prompt once for the existing PostgreSQL administrator password.</li>
