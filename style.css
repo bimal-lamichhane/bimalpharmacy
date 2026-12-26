@@ -605,3 +605,153 @@ footer{background:var(--glass-bg-strong);border-top:1px solid var(--glass-border
   body::before{animation:none}
   .ticker-content{animation:none}
 }
+
+
+/* =========================================
+   BIMAL PHARMACY - PREMIUM EMERALD THEME
+   ========================================= */
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --primary: #047857;
+        --primary-light: #10b981;
+        --primary-dark: #065f46;
+
+        --primary-50: #f0fdf4;
+        --primary-100: #d1fae5;
+        --primary-200: #a7f3d0;
+
+        --secondary: #0f766e;
+        --secondary-light: #14b8a6;
+        --secondary-dark: #115e59;
+        --secondary-50: #f0fdfa;
+        --secondary-100: #ccfbf1;
+
+        --bg-color: #ffffff;
+        --text-main: #102a43;
+        --text-muted: #475569;
+        --text-light: #526477;
+        --border-color: #dbe7df;
+
+        --glass-bg: #ffffff;
+        --glass-bg-strong: #ffffff;
+        --glass-border: #dbe7df;
+        --glass-shadow: 0 6px 24px rgba(6,95,70,.06);
+        --glass-shadow-hover: 0 12px 30px rgba(6,95,70,.10);
+    }
+
+    body::before {
+        display: none;
+    }
+
+    .branding-header {
+        background: #065f46;
+        border-color: #065f46;
+    }
+
+    .branding-header .brand-text h1,
+    .branding-header .brand-text .site-name {
+        color: #ffffff;
+    }
+
+    .branding-header .brand-text p {
+        color: #d1fae5;
+    }
+
+    .branding-header .hamburger-toggle span {
+        background: #ffffff;
+    }
+
+    .navbar {
+        background: #ffffff;
+        border-bottom: 1px solid #dbe7df;
+    }
+
+    .nav-links a {
+        color: #334155;
+    }
+
+    .nav-links a.active,
+    .nav-links a:hover {
+        color: #047857;
+    }
+
+    .news-ticker {
+        background: #d1fae5;
+        color: #065f46;
+        border-bottom: 1px solid #a7f3d0;
+    }
+
+    .hero {
+        background: #ffffff;
+        border: 1px solid #dbe7df;
+        border-radius: 24px;
+        box-shadow: 0 8px 30px rgba(6,95,70,.06);
+    }
+
+    .hero h2 {
+        background: none;
+        color: #102a43;
+        -webkit-text-fill-color: #102a43;
+    }
+
+    #medicineSearch {
+        background: #ffffff;
+        border: 1px solid #a7d5c0;
+        box-shadow: 0 4px 16px rgba(6,95,70,.06);
+    }
+
+    .btn-main,
+    .btn-android {
+        background: #047857;
+        color: #ffffff;
+    }
+
+    .btn-main:hover,
+    .btn-android:hover {
+        background: #065f46;
+        color: #ffffff;
+    }
+
+    .btn-outline {
+        border-color: #047857;
+        color: #047857;
+    }
+
+    .card,
+    .knowledge-card,
+    .feature-card,
+    .split-panel {
+        background: #ffffff;
+        box-shadow: 0 4px 18px rgba(6,95,70,.05);
+    }
+
+    .cta-banner {
+        background: #f0fdf4;
+    }
+
+    footer {
+        background: #064e3b;
+        color: #ecfdf5;
+    }
+
+    footer a {
+        color: #d1fae5;
+    }
+
+    footer a:hover {
+        color: #ffffff;
+    }
+}
+
+@media (prefers-color-scheme: light) {
+    .news-ticker a {
+        color: #065f46 !important;
+        font-weight: 600;
+        text-decoration: underline;
+    }
+
+    .news-ticker a:hover {
+        color: #102a43 !important;
+    }
+}
