@@ -186,6 +186,8 @@ class SiteFooter extends HTMLElement {
           <span class="footer-separator">|</span>
           <a href="privacy-policy.html">Privacy Policy</a>
           <span class="footer-separator">|</span>
+          <a href="/account-deletion">Account deletion</a>
+          <span class="footer-separator">|</span>
           <a href="terms.html">Terms</a>
           <span class="footer-separator">|</span>
           <a href="disclaimer.html">Disclaimer</a>

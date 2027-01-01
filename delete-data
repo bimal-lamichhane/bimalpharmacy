@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Delete User Data</title>
+    <title>Account deletion | Bimal Pharmacy</title>
+    <link rel="canonical" href="https://www.bimalpharmacy.com.np/account-deletion">
 
     <style>
         body{
@@ -50,11 +51,11 @@
 
 <div class="container">
 
-    <h1>Delete Account & User Data</h1>
+    <h1>Bimal Pharmacy account deletion</h1>
 
     <p>
-        If you want to delete your account and all associated user data,
-        please contact us using the email below.
+        Visit the <a href="/account-deletion">Bimal Pharmacy account deletion page</a>
+        to request deletion and see how we verify your account.
     </p>
 
     <div class="email-box">
@@ -62,7 +63,8 @@
     </div>
 
     <p>
-        Send your registered account details and request for permanent deletion.
+        If you email support directly, use the address you used to sign in.
+        Keep passwords, verification codes, prescriptions and medical details out of the message.
     </p>
 
     <p class="warning">
