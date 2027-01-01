@@ -40,6 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let searchManifest = null;
     let medicineLoadState = "loading";
     let requestSequence = 0;
+    let publishedRecords = [];
     function createPromiseCache(limit) {
       const entries = new Map();
       return {
@@ -86,6 +87,15 @@ document.addEventListener('DOMContentLoaded', () => {
         .replace(/(\d)\s+(?=(?:mcg|mg|kg|ml|iu|units?|g|l)\b)/g, "$1");
     }
 
+    function hashStableId(value) {
+      let hash = 2166136261;
+      for (let index = 0; index < String(value || "").length; index++) {
+        hash ^= String(value).charCodeAt(index);
+        hash = Math.imul(hash, 16777619);
+      }
+      return hash >>> 0;
+    }
+
     function searchBucket(token) {
       const prefix = token.slice(0, 2);
       return /^[a-z0-9]{1,2}$/.test(prefix) ? prefix.padEnd(2, "_") : "other";
@@ -113,6 +123,21 @@ document.addEventListener('DOMContentLoaded', () => {
       return response.json();
     }
 
+    async function loadPublishedRecords() {
+      try {
+        const response = await fetch(
+          "https://us-central1-bimal-pharmacy.cloudfunctions.net/getPublishedMedicines",
+        );
+        if (!response.ok) return;
+        const payload = await response.json();
+        publishedRecords = Array.isArray(payload.medicines)
+          ? payload.medicines
+          : [];
+      } catch (_) {
+        publishedRecords = [];
+      }
+    }
+
     async function loadSearchManifest() {
       resultsBox.setAttribute("aria-busy", "true");
       showSearchMessage("🔄 औषधी खोज तयार हुँदैछ...");
@@ -125,6 +150,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         searchManifest = manifest;
+        await loadPublishedRecords();
         medicineLoadState = "ready";
         const loadTime = ((performance.now() - startTime) / 1000).toFixed(1);
         console.log(`✅ Medicine search ready: ${manifest.recordCount} records (${loadTime}s)`);
@@ -288,12 +314,38 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
 
-      return records
+      const staticResults = records
         .map(record => ({ record, score: rankRecord(record, normalizedQuery, tokens) }))
         .filter(item => item.score > 0)
         .sort((left, right) => right.score - left.score || left.record[1].localeCompare(right.record[1]) || left.record[0] - right.record[0])
         .slice(0, 50)
         .map(item => item.record);
+
+      const dynamicResults = publishedRecords
+        .map((medicine) => [
+          hashStableId(medicine.stableId || medicine.brandName),
+          medicine.brandName || "",
+          medicine.genericName || medicine.composition || "",
+          medicine.strength || "",
+          "Medicine",
+          medicine.dosageForm || "",
+          medicine.manufacturer || "",
+          "",
+          medicine.description || "",
+        ])
+        .map(record => ({ record, score: rankRecord(record, normalizedQuery, tokens) }))
+        .filter(item => item.score > 0)
+        .sort((left, right) => right.score - left.score || left.record[1].localeCompare(right.record[1]))
+        .map(item => item.record);
+
+      return [...dynamicResults, ...staticResults]
+        .filter((record, index, all) =>
+          all.findIndex((other) =>
+            normalizeSearchText(other[1]) === normalizeSearchText(record[1])
+            && normalizeSearchText(other[2]) === normalizeSearchText(record[2])
+          ) === index
+        )
+        .slice(0, 50);
     }
 
     function comparePostingCandidates(left, right) {
