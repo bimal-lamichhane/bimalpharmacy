@@ -4,6 +4,50 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
+  const publishedContent = document.getElementById("publishedContent");
+  if (publishedContent) {
+    fetch("https://us-central1-bimal-pharmacy.cloudfunctions.net/getPublishedContent")
+      .then((response) => {
+        if (!response.ok) throw new Error("Published content unavailable");
+        return response.json();
+      })
+      .then((payload) => {
+        if (payload.profile) {
+          document.querySelectorAll("[data-profile-key]").forEach((element) => {
+            const key = element.getAttribute("data-profile-key");
+            if (!key || payload.profile[key] == null) return;
+            element.textContent = String(payload.profile[key]);
+          });
+        }
+        const items = [
+          ...(Array.isArray(payload.announcements) ? payload.announcements : []),
+          ...(Array.isArray(payload.articles) ? payload.articles : []),
+        ].slice(0, 8);
+        publishedContent.replaceChildren();
+        items.forEach((item) => {
+          const article = document.createElement("article");
+          article.className = "topic-card";
+          const title = document.createElement("h3");
+          title.textContent = item.titleNe || item.titleEn || "Published information";
+          const body = document.createElement("p");
+          body.textContent = item.bodyNe || item.bodyEn || "";
+          const reviewed = document.createElement("small");
+          if (item.reviewedAt) reviewed.textContent = `Last reviewed: ${item.reviewedAt}`;
+          if (item.source) {
+            const source = document.createElement("p");
+            source.textContent = `Source: ${item.source}`;
+            article.append(title, body, source, reviewed);
+          } else {
+            article.append(title, body, reviewed);
+          }
+          publishedContent.append(article);
+        });
+      })
+      .catch(() => {
+        publishedContent.replaceChildren();
+      });
+  }
+
   // १. सक्रिय मेनु हाइलाइट गर्ने (Desktop & Mobile Navigation)
   const currentPath = window.location.pathname.split("/").pop() || "index.html";
   const navLinks = document.querySelectorAll('.nav-links a, .nav-item');
